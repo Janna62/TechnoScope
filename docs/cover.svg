@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 260" role="img" aria-label="TechnoScope – Interactive smartphone lab">
+<defs><pattern id="dots" width="18" height="18" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1.2" fill="#454746"/></pattern></defs>
+<rect width="1100" height="260" rx="24" fill="#202322"/>
+<path fill="url(#dots)" d="M550 0H1100V260H550z"/>
+<g font-family="Arial,sans-serif"><text x="54" y="63" fill="#ff7a40" font-family="monospace" font-size="18" letter-spacing="4">3D / SMARTPHONE LAB</text><text x="50" y="152" fill="#fffdf5" font-size="82" font-weight="700" letter-spacing="-4">TechnoScope</text><text x="54" y="207" fill="#d3d5d0" font-size="24">What happens inside your phone?</text></g>
+<g transform="translate(850 136) rotate(-28) skewX(27) scale(1 .58)" stroke-width="4">
+<rect x="-148" y="-15" width="296" height="148" rx="33" fill="#373c3b" stroke="#d3d5d0"/>
+<rect x="-148" y="-80" width="296" height="148" rx="33" fill="#fa591d" stroke="#ff9463"/>
+<rect x="-64" y="-69" width="170" height="124" rx="15" fill="#222525"/>
+<g fill="#202322" stroke="#fff"><circle cx="-104" cy="-40" r="19"/><circle cx="-104" cy="8" r="19"/></g>
+<rect x="-148" y="-146" width="296" height="148" rx="33" fill="#fbf9ed" fill-opacity=".18" stroke="#fff"/>
+<path stroke="#fff" d="M119 -89v34"/></g></svg>

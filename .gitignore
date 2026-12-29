@@ -1,0 +1,9 @@
+.DS_Store
+__pycache__/
+*.pyc
+dist/
+generated/
+upstream/
+.env*
+node_modules/
+*.log

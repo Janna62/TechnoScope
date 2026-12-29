@@ -1,0 +1,97 @@
+{
+ "models": [
+  {
+   "b": "POCO",
+   "n": "POCO F8 Ultra",
+   "d": 6.85,
+   "w": 218,
+   "h": 120,
+   "c": "Snapdragon 8 Elite Gen 5",
+   "bat": 6500,
+   "year": 2025,
+   "url": "https://www.mi.com/global/product/poco-f8-ultra/specs/",
+   "mp": [
+    "50",
+    "50",
+    "50"
+   ],
+   "usb": "USB-C",
+   "res": "1200 x 2608",
+   "dim": "163.33 x 77.82 x 7.9",
+   "five": true
+  },
+  {
+   "b": "OnePlus",
+   "n": "OnePlus 15",
+   "d": 6.78,
+   "w": 215,
+   "h": 120,
+   "c": "Snapdragon 8 Elite Gen 5",
+   "bat": 7300,
+   "year": 2025,
+   "url": "https://www.oneplus.com/us/15/specs",
+   "mp": [
+    "50",
+    "50",
+    "50"
+   ],
+   "usb": "USB-C",
+   "res": "1272 x 2772",
+   "dim": "",
+   "five": true
+  }
+ ],
+ "scores": {
+  "POCO F8 Ultra": {
+   "v": "V12",
+   "score": 3890245,
+   "testURL": "https://www.antutu.com/web/ranking",
+   "origin": "AnTuTu",
+   "month": "11/2026"
+  },
+  "OnePlus 15": {
+   "v": "V12",
+   "score": 3890327,
+   "testURL": "https://www.antutu.com/web/ranking",
+   "origin": "AnTuTu",
+   "month": "11/2026"
+  },
+  "RedMagic 10 Pro": {
+   "v": "V10",
+   "score": 2726348,
+   "testURL": "https://garumax.com/redmagic-10-pro-review",
+   "origin": "garumax.com"
+  },
+  "Nothing Phone (2a)": {
+   "v": "V10",
+   "score": 692449,
+   "testURL": "https://www.mysmartprice.com/gear/mobiles/mobiles-reviews/nothing-phone-2a-review/",
+   "origin": "mysmartprice.com"
+  },
+  "Nothing Phone (2a) Plus": {
+   "v": "V10",
+   "score": 780748,
+   "testURL": "https://www.mysmartprice.com/gear/mobiles/mobiles-reviews/nothing-phone-2a-plus-first-impressions/",
+   "origin": "mysmartprice.com"
+  },
+  "Nothing CMF Phone 1": {
+   "v": "V10",
+   "score": 639355,
+   "testURL": "https://www.gadgets360.com/mobiles/reviews/cmf-phone-1-review-6168808",
+   "origin": "gadgets360.com"
+  },
+  "Nothing Phone (3a)": {
+   "v": "V10",
+   "score": 799508,
+   "testURL": "https://garumax.com/nothing-phone-3a-review",
+   "origin": "garumax.com"
+  },
+  "Nothing Phone (3a) Pro": {
+   "v": "V10",
+   "score": 806076,
+   "testURL": "https://www.smartprix.com/bytes/nothing-phone-3a-pro-review-mid-range-excellence-with-a-unique-twist/",
+   "origin": "smartprix.com"
+  }
+ },
+ "date": "29.12.2026"
+}

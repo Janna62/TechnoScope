@@ -1,2 +1,54 @@
-# TechnoScope
-An interactive 3D smartphone lab for curious minds. Explore components, compare phones, build a concept and play engineering games in English or Russian.
+![TechnoScope](docs/cover.svg)
+
+[Open the lab](https://Janna62.github.io/TechnoScope/) · [Открыть на русском](https://Janna62.github.io/TechnoScope/ru/) · [Sources](THIRD_PARTY.md) · [MIT](LICENSE)
+
+Built by a mom for her curious son. Made for every child who wonders what's inside.
+
+## Try a three-minute experiment
+
+1. Open **RedMagic 10 Pro**. Choose **How it works → Photo** and follow the light from the lens to a picture on the display.
+2. Select **Battery → Inspect part**. Drag to rotate, scroll or pinch to zoom, and use Space + drag or two fingers to pan. Press **0** to reset.
+3. Compare **Nothing Phone (3a)** with **Nothing Phone (3a) Pro**. How much does the AnTuTu score change? Check the version and sources before deciding what that difference means.
+
+![Inside a phone](docs/lab.jpg)
+
+Explore over 2,450 catalog entries. Cut through a 3D model, look at heat flow, compare up to four phones, design a concept and play six engineering games.
+
+![Compare four phones](docs/compare.jpg)
+
+**What the models show.** The procedural 3D illustrations teach how components interact. Placement, colors, camera geometry and thermal animations are illustrative. Use linked manufacturer documentation for model-specific details. This is not a repair guide.
+
+**Scores.** The public beta includes eight sourced AnTuTu observations. A missing result means unknown. Compare only matching platforms and test versions. Configurations and test conditions can change the result.
+
+**Privacy.** Favorites, designs and game progress stay in browser storage. No login or analytics. Optional voice commands use browser speech services. A browser may send audio for recognition after you opt in. Avoid personal information. Text controls work without a microphone.
+
+## Run locally
+
+Use Python 3.10+ and a modern browser with WebGL. No npm install is needed.
+
+```sh
+python3 scripts/build.py
+python3 -m http.server 8000 --directory dist
+```
+
+Open [localhost](http://localhost:8000/). With Node.js 20+ installed, run `python3 tests/check.py` after building.
+
+## How updates work
+
+The Pages workflow rebuilds on pushes to main, manual runs and Mondays at 06:17 UTC. It imports supported Google Pixel phones from LineageOS Wiki, applies reviewed records from data/updates.json, validates both editions and deploys the static output. The base build works without a network connection. To reproduce the additional records, install PyYAML 6.0.3 and run `python3 scripts/refresh.py /path/to/lineage_wiki/_data/devices` before building.
+
+Benchmark changes require source review. The workflow never scrapes rankings. See [contribution notes](CONTRIBUTING.md).
+
+## По-русски
+
+TechnoScope — лаборатория смартфонов для детей и родителей. Откройте «Как это работает», выберите «Зарядка» и проследите путь энергии от разъёма до аккумулятора. Чтобы рассмотреть деталь со всех сторон, выберите её и нажмите «Рассмотреть отдельно».
+
+![Лаборатория на русском](docs/lab-ru.jpg)
+
+3D-модели учебные. Расположение деталей может отличаться от конкретной модели. Сравнивайте результаты AnTuTu в пределах одной версии и платформы. Голосовые команды зависят от браузера. Можно пользоваться всеми разделами без микрофона.
+
+## Roadmap
+
+- Expand reviewed model-specific teardowns and benchmark citations.
+- Extend the weekly importer to more brands with reusable data.
+- Test gestures and speech on more physical Android devices.
