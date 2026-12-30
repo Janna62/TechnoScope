@@ -300,7 +300,12 @@ function assembly() {
 }
 
 initLab();
-load(phones.findIndex((a) => a.n === "RedMagic 10 Pro"));
+const query = new URLSearchParams(location.search);
+const startPhone = phones.find(a=>a.n===query.get("phone")) || phones.find(a=>a.n==="RedMagic 10 Pro");
+load(startPhone.id);
+const second = phones.find(a=>a.n===query.get("vs"));
+if(second && second!==startPhone) compareWith(second.id);
+if(renderer && ["5","6"].includes(query.get("part"))) $("parts").children[Number(query.get("part"))].click();
 if (renderer) {
   resize();
   draw();

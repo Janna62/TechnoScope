@@ -8,10 +8,10 @@ for root in [Path('dist'), Path('dist/ru')]:
     html = (root/'index.html').read_text()
     for file in re.findall(r'(?:src|href)="([^"]+)"',html):
         if not file.startswith('https:'):
-            assert (root/file).is_file(), file
+            assert (root/file).is_file() or (root/file/"index.html").is_file(), file
     for file in root.glob('*.js'):
         subprocess.run(['node','--check',file],check=True)
-    rows, updates, hardware = [json.loads(line.split('=',1)[1][:-1]) for line in (root/'catalog.js').read_text().splitlines()]
+    rows, updates, hardware, core = [json.loads(line.split('=',1)[1][:-1]) for line in (root/'catalog.js').read_text().splitlines()]
     records = rows + updates['models']
     names = {a['n'] for a in records}
     assert len(names)==len(records)>=2437
@@ -30,3 +30,11 @@ for root in [Path('dist'), Path('dist/ru')]:
             battle.add(a['score'])
     assert len(battle)>=2
     print(root, len(names)+13, 'models,',len(updates['scores']),'scores')
+
+assert len(core)==13
+import xml.etree.ElementTree as ET
+urls = [e.text for e in ET.parse('dist/sitemap.xml').iterfind('.//{*}loc')]
+assert len(set(urls)) == len(urls) == (len(records)+len(core)+7)*2
+for url in urls:
+    target = Path('dist') / url.split('/TechnoScope/')[1]
+    assert target.is_file() or (target/'index.html').is_file()

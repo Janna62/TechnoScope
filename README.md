@@ -1,8 +1,18 @@
-![TechnoScope](docs/cover.svg)
+# TechnoScope
 
-[Open the lab](https://Janna62.github.io/TechnoScope/) · [Открыть на русском](https://Janna62.github.io/TechnoScope/ru/) · [Sources](THIRD_PARTY.md) · [MIT](LICENSE)
+[![Pages](https://github.com/Janna62/TechnoScope/actions/workflows/pages.yml/badge.svg)](https://github.com/Janna62/TechnoScope/actions/workflows/pages.yml)
+[![MIT](https://img.shields.io/badge/license-MIT-23584c)](LICENSE)
+[![Release](https://img.shields.io/github/v/release/Janna62/TechnoScope?include_prereleases)](https://github.com/Janna62/TechnoScope/releases)
 
-Built by a mom for her curious son. Made for every child who wonders what's inside.
+**Built by a mom for her curious son. Made for every child who wonders what's inside.**
+
+[Open the 3D lab](https://janna62.github.io/TechnoScope/) · [Открыть на русском](https://janna62.github.io/TechnoScope/ru/) · [Phone guide](https://janna62.github.io/TechnoScope/guide/) · [Sources](THIRD_PARTY.md)
+
+![An animated teardown of the teaching model](docs/demo.gif)
+
+## Help build the lab
+
+[Choose a first issue](https://github.com/Janna62/TechnoScope/issues?q=is%3Aopen+label%3A%22good+first+issue%22) or [read the contribution guide](CONTRIBUTING.md). We welcome sourced hardware corrections, translations, new experiments, touch testing and original 3D parts.
 
 ## Try a three-minute experiment
 

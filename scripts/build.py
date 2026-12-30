@@ -1,5 +1,6 @@
 """Build two static editions. Run from the repository root."""
 import json
+import explore
 import re
 from pathlib import Path
 from shutil import copytree, copyfile
@@ -29,7 +30,8 @@ def build(lang):
     if extra.exists():
         updates['models'] += read(extra)
     hardware = local(Path('data/hardware.json').read_text())
-    data = {'catalogRows':rows, 'weeklyData':updates, 'supplements':json.loads(hardware)}
+    core = read('data/core.json')
+    data = {'catalogRows':rows, 'weeklyData':updates, 'supplements':json.loads(hardware), 'corePhones':core}
     (folder/'catalog.js').write_text(''.join('const '+k+'='+json.dumps(v,ensure_ascii=False)+';\n' for k,v in data.items()))
     files = ['vendor/three.min.js','catalog.js']
     for f in sorted(src.glob('*.js')):
@@ -37,8 +39,9 @@ def build(lang):
             continue
         (folder/f.name).write_text(local(f.read_text()))
         files.append(f.name)
-    (folder/'index.html').write_text(page.replace('<!-- scripts -->','\n'.join(f'<script src="{f}"></script>' for f in files)))
+    explore.publish(folder,core+rows+updates['models'],updates['scores'],page.replace('<!-- scripts -->','\n'.join(f'<script src="{f}"></script>' for f in files)),ru)
 
 if __name__ == '__main__':
     for lang in ['en','ru']:
         build(lang)
+    explore.sitemap()

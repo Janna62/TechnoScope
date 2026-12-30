@@ -1,42 +1,4 @@
-const $ = (id) => document.getElementById(id),
-  phones = [],
-  apple = "https://support.apple.com/en-us/",
-  google = "https://support.google.com/pixelphone/answer/7158570?hl=ru",
-  sam =
-    "https://news.samsung.com/global/take-your-passions-further-with-the-new-samsung-galaxy-s23-series-designed-for-a-premium-experience-today-and-beyond";
-function add(b, n, d, w, h, c, z, url) {
-  phones.push({ b, n, d, w, h, c, z, url });
-}
-for (let j of [0, 1])
-  ["", " Plus", " Pro", " Pro Max"].forEach((x, i) =>
-    add(
-      "Apple",
-      "iPhone " + (15 + j) + x,
-      [6.1, 6.7, j ? 6.3 : 6.1, j ? 6.9 : 6.7][i],
-      (j ? [170, 199, 199, 227] : [171, 201, 187, 221])[i],
-      i > 1 ? 120 : 60,
-      (j
-        ? ["A18", "A18", "A18 Pro", "A18 Pro"]
-        : ["A16 Bionic", "A16 Bionic", "A17 Pro", "A17 Pro"])[i],
-      i < 2 ? 0 : i === 2 && !j ? 3 : 5,
-      apple + (j ? 121029 + i : 111831 - i),
-    ),
-  );
-add("Google", "Pixel 8", 6.2, 187, 120, "Tensor G3", 0, google);
-add("Google", "Pixel 8 Pro", 6.7, 213, 120, "Tensor G3", 5, google);
-["", "+", " Ultra"].forEach((x, i) =>
-  add(
-    "Samsung",
-    "Galaxy S23" + x,
-    [6.1, 6.6, 6.8][i],
-    [168, 196, 234][i],
-    120,
-    "Snapdragon 8 Gen 2 for Galaxy",
-    i === 2 ? 10 : 3,
-    sam,
-  ),
-);
-
+const $ = (id) => document.getElementById(id), phones = corePhones, apple="https://support.apple.com/en-us/";
 const parts = [
   [
     "Экран",
@@ -109,12 +71,6 @@ const manuals = [
   104901, 104859, 104873, 104918, 120648, 120665, 120805, 120821,
 ];
 const fmt = (x) => x.toLocaleString("ru-RU");
-phones.forEach((a, i) => {
-  a.year = i < 4 || i >= 8 ? 2023 : 2024;
-  a.usb = "USB-C";
-  a.five = true;
-  a.bat = [0, 0, 0, 0, 0, 0, 0, 0, 4575, 5050, 3900, 4700, 5000][i];
-});
 phones.push(...catalogRows.map((a) => ({ ...a, extra: true })));
 phones.forEach((a, i) =>
   Object.assign(a, {
