@@ -53,3 +53,5 @@ Wikimedia Commons thumbnails, resized for display. The licenses below apply to t
 - Xiaomi 14 (rear) · [茅野ふたば](https://commons.wikimedia.org/wiki/File:Xiaomi_14_rear_(July_10,_2026).jpg) · [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0)
 - Huawei P30 Pro (rear) · [Designer2k2](https://commons.wikimedia.org/wiki/File:Huawei_P30_Pro_R%C3%BCckseite.jpg) · [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0)
 - OnePlus 6 (front) · [Pahkiqaz](https://commons.wikimedia.org/wiki/File:OnePlus_6_Front1.jpg) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0)
+
+The [Pixel 8](https://support.google.com/pixelphone/answer/7158570?hl=en) and [iPhone 15 Plus](https://support.apple.com/en-us/111830) exterior proportions use manufacturer dimensions. The photo textures are cropped and projected onto approximate geometry and remain CC BY-SA 4.0 with the credits above.

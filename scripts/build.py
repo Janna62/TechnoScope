@@ -41,6 +41,10 @@ def build(lang):
         if f.name.startswith('05-') and f.stem != '05-'+lang:
             continue
         source=local(f.read_text())
+        if f.name=="02-surfaces.js":
+            inline={a['file']:'data:image/jpeg;base64,'+base64.b64encode((folder/'assets'/a['file']).read_bytes()).decode('ascii')
+                    for name in ['Pixel 8','iPhone 15 Plus'] for a in images[name]}
+            source='const embeddedSurfaces='+json.dumps(inline)+';\n'+source
         if f.name=="02-showcase.js":
             photo=base64.b64encode((folder/"assets/iphone15pro.jpg").read_bytes()).decode("ascii")
             source=source.replace("assets/iphone15pro.jpg","data:image/jpeg;base64,"+photo)

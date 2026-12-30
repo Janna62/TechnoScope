@@ -401,6 +401,7 @@ function build() {
     p.b === "RedMagic" ? "white" : "#33383b",
   );
   if(isPro())proExterior();
+  else if(surfaces[p.n])buildSurfaces(surfaces[p.n]);
   for (let a of groups) {
     let center = new T.Box3().setFromObject(a).getCenter(new T.Vector3());
     a.userData.center = center;
@@ -522,7 +523,7 @@ function draw() {
     if (!solo) a.position.z = z[i] * t;
   });
   groups[11].children.forEach((m) => {
-    if (!m.material.map && !isPro()) {
+    if (!m.material.map && !hasExterior()) {
       m.material.transparent = true;
       m.material.opacity = !solo && t > 0.7 ? 0.44 : 1;
     }

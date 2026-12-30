@@ -65,16 +65,21 @@ function proExterior() {
 function makeHandset(){
   handset.traverse(m=>m.material?.dispose());
   handset.clear();
-  if(!isPro())return;
+  if(!hasExterior())return;
+  const [h,,depth]=surfaces[p.n]?.size||[146.6,70.6,8.25];
   for(const id of [0,1,5,11]){
     const group=groups[id];
     for(const m of group.children){
       if(!m.material)continue;
       const copy=m.clone();
       copy.material=m.material.clone();
+      if(m.material.userData.glassLimit){
+        copy.material.onBeforeCompile=m.material.onBeforeCompile;
+        copy.material.customProgramCacheKey=m.material.customProgramCacheKey;
+      }
       copy.material.clippingPlanes=null;
-      if(id===0)copy.position.z=.412-8.25*6.5/146.6+.013;
-      if(id===1)copy.position.z+=.442-8.25*6.5/146.6/2;
+      if(id===0)copy.position.z=.412-depth*6.5/h+.013;
+      if(id===1)copy.position.z+=.442-depth*6.5/h/2;
       handset.add(copy);
     }
   }
@@ -89,15 +94,15 @@ function positionPair(){
   return visible?Math.min(.95,cam.right/7.35):1;
 }
 function configureExterior(){
-  paired=isPro()&&preferPair;
-  $('pair').hidden=!isPro();
+  paired=hasExterior()&&preferPair;
+  $('pair').hidden=!hasExterior();
   const available=Boolean(verifiedPhotos[p.n]);
   $('realPhoto').hidden=!available;
   $('referenceSource').hidden=available;
   $('referenceSource').href=p.url;
   $('photoGallery').replaceChildren();
   if ($('photoDialog').open) $('photoDialog').close();
-  $('paintLabel').hidden=isPro();
+  $('paintLabel').hidden=hasExterior();
   $('pair').setAttribute('aria-pressed',String(paired));
   $('pair').classList.toggle('active',paired);
 }
