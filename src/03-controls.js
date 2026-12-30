@@ -271,7 +271,7 @@ function switchView(v) {
   $("show3").classList.toggle("active", v);
   $("show2").classList.toggle("active", !v);
   $("note").textContent = v
-    ? "Корпус и детали показаны условно"
+    ? (hasExterior() ? "Корпус по фото · Внутри учебная схема" : "Корпус и детали показаны условно")
     : index < 8
       ? "Руководство Apple"
       : "iFixit";

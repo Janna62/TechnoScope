@@ -1,6 +1,7 @@
 // Dimensions in millimetres. Crop rectangles are fractions of the source photo.
 // Each raised part samples the same photograph as the glass beneath it.
 const surfaces = {
+  ...exteriorProfiles,
   'Pixel 8': {
     size:[150.5,70.8,8.9], radius: .36, metal:0xc6b6a6,
     front:[62/266,45/400,150/266,327/400],
@@ -29,28 +30,47 @@ function buildSurfaces(spec){
       const src=location.protocol==='file:'?embeddedSurfaces[record.file]:'assets/'+record.file;
       surfaceMaps.set(record.file,new T.TextureLoader().load(src,()=>{dirty=true}));
     }
-    const [left,top,sw,sh]=spec[side];
+    const [x,y,a,b,c,d,e,f]=spec[side];
+    // Convert legacy rectangles to clockwise corners. Use a homography so
+    // straight lines stay straight even on oblique photographs.
+    const pts=c===undefined?[x,y,x+a,y,x+a,y+b,x,y+b]:[x,y,a,b,c,d,e,f];
+    const [X,Y,A,B,C,D,E,F]=pts;
+    const dx=X-A+C-E,dy=Y-B+D-F;
+    const det=(A-C)*(F-D)-(E-C)*(B-D);
+    const u=(dx*(F-D)-dy*(E-C))/det, v=((A-C)*dy-(B-D)*dx)/det;
+    const matrix=new T.Matrix3().set(A-X+u*A,E-X+v*E,X,B-Y+u*B,F-Y+v*F,Y,u,v,1);
     const {position,uv}=m.geometry.attributes;
     m.updateMatrix();
-    const v=new T.Vector3();
+    const point=new T.Vector3();
     for(let i=0;i<position.count;i++){
-      v.fromBufferAttribute(position,i).applyMatrix4(m.matrix);
-      // The removable back panel samples plain glass below the camera unit.
-      // The complete camera image is projected only on its raised module.
-      const y=.5-v.y/h;
-      uv.setXY(i,left+sw*(.5+(front?-v.x:v.x)/w),1-top-sh*y);
+      point.fromBufferAttribute(position,i).applyMatrix4(m.matrix);
+      uv.setXY(i,.5+(front?-point.x:point.x)/w,.5-point.y/h);
     }
     m.material.dispose();
     m.material=new T.MeshBasicMaterial({map:surfaceMaps.get(record.file),side:T.DoubleSide});
-    if(g===groups[11]){
-      const limit=1-top-.238*sh;
-      m.material.onBeforeCompile=shader=>{
-        shader.fragmentShader=shader.fragmentShader.replace('#include <map_fragment>',
-          'vec2 glassUV=vUv; glassUV.y=min(glassUV.y,'+limit.toFixed(6)+'); diffuseColor*=texture2D(map,glassUV);');
-      };
-      m.material.userData.glassLimit=limit;
-      m.material.customProgramCacheKey=()=>String(limit);
-    }
+    const glass=g===groups[11];
+    const limit=glass?spec.clear??.238:0;
+    const [center,,span]=spec.bars[0];
+    const bounds=new T.Vector2(center-span/2,center+span/2);
+    m.material.onBeforeCompile=shader=>{
+      shader.uniforms.cameraEdges={value:bounds};
+      shader.uniforms.projectionPhoto={value:matrix};
+      shader.uniforms.clearTo={value:limit};
+      shader.fragmentShader='uniform vec2 cameraEdges; uniform mat3 projectionPhoto; uniform float clearTo;\n'+
+        shader.fragmentShader.replace('#include <map_fragment>',`
+          // Cover the detached module's footprint with adjacent glass.
+          vec2 xy=vUv;
+          if(xy.y<clearTo && xy.x>=cameraEdges.x && xy.x<=cameraEdges.y){
+            if(cameraEdges.y<.95 && cameraEdges.x<.05) xy.x=cameraEdges.y+.015;
+            else if(cameraEdges.x>.05 && cameraEdges.y<.95)
+              xy.x=xy.x<(cameraEdges.x+cameraEdges.y)*.5?cameraEdges.x-.015:cameraEdges.y+.015;
+            else xy.y=clearTo+.01;
+          }
+          vec3 samplePoint=projectionPhoto*vec3(xy,1.);
+          vec2 photoUV=samplePoint.xy/samplePoint.z;
+          diffuseColor*=texture2D(map,vec2(photoUV.x,1.-photoUV.y));`);
+    };
+    m.material.customProgramCacheKey=()=>'photoProjection';
     m.userData.photo=true;
   };
   for(const id of [0,1,5,11]){

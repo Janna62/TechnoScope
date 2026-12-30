@@ -24,6 +24,8 @@
 
 [View iPhone 15 Pro](https://janna62.github.io/TechnoScope/?phone=iPhone%2015%20Pro) to compare a real front and back photograph with the 3D reconstruction. Photo and texture attribution is in [Sources](THIRD_PARTY.md).
 
+The [Commons review](data/photo-audit.csv) covers 235 categories. Filter the catalog by photo to find 156 phones with photographs. For 40 of them, **Side by side** shows a photo-textured exterior beside the teaching model. Try [Xiaomi 14](https://janna62.github.io/TechnoScope/?phone=Xiaomi%2014) or [OnePlus 6T](https://janna62.github.io/TechnoScope/?phone=OnePlus%206T). Reflections, retail security mounts and labels can remain visible in the source images. The edges, buttons, camera depth and internal layout are approximate.
+
 Explore over 2,450 catalog entries. Cut through a 3D model, look at heat flow, compare up to four phones, design a concept and play six engineering games.
 
 ![Compare four phones](docs/compare.jpg)

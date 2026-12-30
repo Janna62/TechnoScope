@@ -36,6 +36,7 @@ def build(lang):
     (folder/'catalog.js').write_text(''.join('const '+k+'='+json.dumps(v,ensure_ascii=False)+';\n' for k,v in data.items()))
     images=read('data/photos.json')
     (folder/'photos.js').write_text('const verifiedPhotos = '+json.dumps(images,ensure_ascii=False)+';')
+    profiles=read('data/exteriors.json')
     files = ['vendor/three.min.js','catalog.js','photos.js']
     for f in sorted(src.glob('*.js')):
         if f.name.startswith('05-') and f.stem != '05-'+lang:
@@ -43,8 +44,11 @@ def build(lang):
         source=local(f.read_text())
         if f.name=="02-surfaces.js":
             inline={a['file']:'data:image/jpeg;base64,'+base64.b64encode((folder/'assets'/a['file']).read_bytes()).decode('ascii')
-                    for name in ['Pixel 8','iPhone 15 Plus'] for a in images[name]}
-            source='const embeddedSurfaces='+json.dumps(inline)+';\n'+source
+                    for name in [*profiles,'Pixel 8','iPhone 15 Plus'] for a in images[name]}
+            (folder/'local-textures.js').write_text('const embeddedSurfaces='+json.dumps(inline)+';')
+            loader = r'''<script>if(location.protocol==='file:')document.write('<script src="local-textures.js"><\/script>')</script>'''
+            page=page.replace('<!-- scripts -->',loader+'<!-- scripts -->')
+            source='const exteriorProfiles='+json.dumps(profiles)+';\n'+source
         if f.name=="02-showcase.js":
             photo=base64.b64encode((folder/"assets/iphone15pro.jpg").read_bytes()).decode("ascii")
             source=source.replace("assets/iphone15pro.jpg","data:image/jpeg;base64,"+photo)

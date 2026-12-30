@@ -47,8 +47,24 @@ for model, photos in images.items():
     for p in photos:
         assert p['view'] in ('front','rear','both')
         assert p['artist'] and p['source'].startswith('https://commons.wikimedia.org/wiki/File:')
-        assert p['license'].rstrip('/') in ('https://creativecommons.org/licenses/by/4.0','https://creativecommons.org/licenses/by-sa/4.0')
+        url=p['license'].rstrip('/')
+        assert re.fullmatch(r'https://creativecommons[.]org/(licenses/by(-sa)?/[234][.]0|publicdomain/zero/1[.]0)',url)
+        if 'licenseLabel' in p:
+            label='CC0' if 'publicdomain' in url else ('CC BY-SA ' if '/by-sa/' in url else 'CC BY ')+url.split('/')[-1]
+            assert label==p['licenseLabel']
         assert re.fullmatch('[a-z0-9-]+[.]jpg',p['file'])
         for root in [Path('dist'),Path('dist/ru')]:
             assert (root/'assets'/p['file']).read_bytes().startswith(b'\xff\xd8')
 print(len(images),'models with photographs')
+
+profiles=json.loads(Path('data/exteriors.json').read_text())
+paired={name for name,entries in images.items() if len(entries)==2 or entries[0]['view']=='both'}
+assert paired==set(profiles)|{'Pixel 8','iPhone 15 Pro','iPhone 15 Plus'}
+for name,spec in profiles.items():
+    assert len(spec['size'])==3 and all(x>0 for x in spec['size'])
+    for side in ['front','rear']:
+        coords=spec[side]
+        assert len(coords)==8 and all(0<=x<=1 for x in coords)
+        assert all((coords[(i+2)%8]-coords[i])*(coords[(i+5)%8]-coords[i+1]) >
+                   (coords[(i+3)%8]-coords[i+1])*(coords[(i+4)%8]-coords[i]) for i in range(0,8,2)),name
+print(len(paired),'photo-based exteriors')

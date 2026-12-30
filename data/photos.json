@@ -10,18 +10,12 @@
   ],
   "iPhone 15": [
     {
-      "file": "iphone-15-rear.jpg",
-      "view": "rear",
-      "artist": "ThePhotoGraphIc",
-      "source": "https://commons.wikimedia.org/wiki/File:Back_of_iPhone_15.jpg",
-      "license": "https://creativecommons.org/licenses/by-sa/4.0"
-    },
-    {
-      "file": "iphone-15-front.jpg",
-      "view": "front",
-      "artist": "Kyu3",
-      "source": "https://commons.wikimedia.org/wiki/File:IPhone_15.jpg",
-      "license": "https://creativecommons.org/licenses/by-sa/4.0"
+      "file": "commons-142507486.jpg",
+      "view": "both",
+      "artist": "IPHONE 15",
+      "source": "https://commons.wikimedia.org/wiki/File:IPhone_15.JPG",
+      "license": "https://creativecommons.org/licenses/by-sa/4.0",
+      "licenseLabel": "CC BY-SA 4.0"
     }
   ],
   "iPhone 15 Plus": [
@@ -35,47 +29,76 @@
   ],
   "iPhone 15 Pro Max": [
     {
-      "file": "iphone-15-pro-max-front.jpg",
-      "view": "front",
-      "artist": "Ayamano2021",
-      "source": "https://commons.wikimedia.org/wiki/File:Front_of_iPhone_15_Pro_Max.jpg",
-      "license": "https://creativecommons.org/licenses/by/4.0"
+      "file": "commons-143180954.jpg",
+      "view": "both",
+      "artist": "Ka Kit Pang",
+      "source": "https://commons.wikimedia.org/wiki/File:IPhone_15_Pro_Max.jpeg",
+      "license": "https://creativecommons.org/licenses/by-sa/4.0",
+      "licenseLabel": "CC BY-SA 4.0"
     }
   ],
   "iPhone 16": [
     {
-      "file": "iphone-16-rear.jpg",
+      "file": "commons-157609168.jpg",
       "view": "rear",
-      "artist": "Kyu3a",
-      "source": "https://commons.wikimedia.org/wiki/File:Back_of_iPhone_16_Blue_model.jpg",
-      "license": "https://creativecommons.org/licenses/by-sa/4.0"
+      "artist": "メイド理世",
+      "source": "https://commons.wikimedia.org/wiki/File:IPhone_16_(54251031797).jpg",
+      "license": "https://creativecommons.org/licenses/by-sa/2.0",
+      "licenseLabel": "CC BY-SA 2.0"
+    },
+    {
+      "file": "commons-157609172.jpg",
+      "view": "front",
+      "artist": "メイド理世",
+      "source": "https://commons.wikimedia.org/wiki/File:IPhone_16_(54251926606).jpg",
+      "license": "https://creativecommons.org/licenses/by-sa/2.0",
+      "licenseLabel": "CC BY-SA 2.0"
     }
   ],
   "iPhone 16 Plus": [
     {
-      "file": "iphone-16-plus-rear.jpg",
+      "file": "commons-153471066.jpg",
       "view": "rear",
-      "artist": "Kyu3a",
-      "source": "https://commons.wikimedia.org/wiki/File:Back_of_iPhone_16_Plus.jpg",
-      "license": "https://creativecommons.org/licenses/by-sa/4.0"
+      "artist": "メイド理世",
+      "source": "https://commons.wikimedia.org/wiki/File:Back_view_of_iPhone_16_Plus_in_Pink.jpg",
+      "license": "https://creativecommons.org/licenses/by-sa/4.0",
+      "licenseLabel": "CC BY-SA 4.0"
     }
   ],
   "iPhone 16 Pro": [
     {
-      "file": "iphone-16-pro-rear.jpg",
+      "file": "commons-204073221.jpg",
       "view": "rear",
-      "artist": "Kyu3a",
-      "source": "https://commons.wikimedia.org/wiki/File:Back_of_iPhone_16_Pro_Silver_model.jpg",
-      "license": "https://creativecommons.org/licenses/by-sa/4.0"
+      "artist": "Photograph by Mike Peel (www.mikepeel.net).",
+      "source": "https://commons.wikimedia.org/wiki/File:IPhone_16_Pro_2026_04.jpg",
+      "license": "https://creativecommons.org/licenses/by-sa/4.0",
+      "licenseLabel": "CC BY-SA 4.0"
+    },
+    {
+      "file": "commons-204073225.jpg",
+      "view": "front",
+      "artist": "Photograph by Mike Peel (www.mikepeel.net).",
+      "source": "https://commons.wikimedia.org/wiki/File:IPhone_16_Pro_2026_05.jpg",
+      "license": "https://creativecommons.org/licenses/by-sa/4.0",
+      "licenseLabel": "CC BY-SA 4.0"
     }
   ],
   "iPhone 16 Pro Max": [
     {
-      "file": "iphone-16-pro-max-rear.jpg",
+      "file": "commons-157609199.jpg",
       "view": "rear",
-      "artist": "Kyu3a",
-      "source": "https://commons.wikimedia.org/wiki/File:Back_of_iPhone_16_Pro_Max_Gold_model.jpg",
-      "license": "https://creativecommons.org/licenses/by-sa/4.0"
+      "artist": "メイド理世",
+      "source": "https://commons.wikimedia.org/wiki/File:IPhone_16_Pro_Max_(54252176444).jpg",
+      "license": "https://creativecommons.org/licenses/by-sa/2.0",
+      "licenseLabel": "CC BY-SA 2.0"
+    },
+    {
+      "file": "commons-157609188.jpg",
+      "view": "front",
+      "artist": "メイド理世",
+      "source": "https://commons.wikimedia.org/wiki/File:IPhone_16_Pro_Max_(54252176424).jpg",
+      "license": "https://creativecommons.org/licenses/by-sa/2.0",
+      "licenseLabel": "CC BY-SA 2.0"
     }
   ],
   "Pixel 8": [
@@ -114,20 +137,30 @@
   ],
   "Galaxy S23 Ultra": [
     {
-      "file": "galaxy-s23-ultra-rear.jpg",
+      "file": "commons-163296840.jpg",
+      "view": "front",
+      "artist": "Gannu03",
+      "source": "https://commons.wikimedia.org/wiki/File:Samsung_S23_Ultra.jpg",
+      "license": "https://creativecommons.org/licenses/by-sa/4.0",
+      "licenseLabel": "CC BY-SA 4.0"
+    },
+    {
+      "file": "commons-131001227.jpg",
       "view": "rear",
-      "artist": "メイド理世",
-      "source": "https://commons.wikimedia.org/wiki/File:Back_view_of_Samsung_Galaxy_S23_Ultra_Green.jpg",
-      "license": "https://creativecommons.org/licenses/by-sa/4.0"
+      "artist": "Questions and",
+      "source": "https://commons.wikimedia.org/wiki/File:Galaxy_s23_ultra.jpg",
+      "license": "https://creativecommons.org/licenses/by-sa/4.0",
+      "licenseLabel": "CC BY-SA 4.0"
     }
   ],
   "OnePlus 13": [
     {
-      "file": "oneplus-13-rear.jpg",
+      "file": "commons-176620518.jpg",
       "view": "rear",
       "artist": "Maksdroider",
       "source": "https://commons.wikimedia.org/wiki/File:OnePlus_13_back.jpg",
-      "license": "https://creativecommons.org/licenses/by-sa/4.0"
+      "license": "https://creativecommons.org/licenses/by-sa/4.0",
+      "licenseLabel": "CC BY-SA 4.0"
     }
   ],
   "Xiaomi 14": [
@@ -157,11 +190,1636 @@
   ],
   "OnePlus 6": [
     {
-      "file": "oneplus-6-front.jpg",
+      "file": "commons-69396924.jpg",
       "view": "front",
       "artist": "Pahkiqaz",
       "source": "https://commons.wikimedia.org/wiki/File:OnePlus_6_Front1.jpg",
-      "license": "https://creativecommons.org/licenses/by/4.0"
+      "license": "https://creativecommons.org/licenses/by/4.0",
+      "licenseLabel": "CC BY 4.0"
+    }
+  ],
+  "Pixel 9 Pro XL": [
+    {
+      "file": "commons-156666037.jpg",
+      "view": "rear",
+      "artist": "D.328",
+      "source": "https://commons.wikimedia.org/wiki/File:Google_Pixel_9_Pro_XL_(back).jpg",
+      "license": "https://creativecommons.org/licenses/by-sa/4.0",
+      "licenseLabel": "CC BY-SA 4.0"
+    }
+  ],
+  "Galaxy S23+": [
+    {
+      "file": "commons-131001229.jpg",
+      "view": "rear",
+      "artist": "Questions and",
+      "source": "https://commons.wikimedia.org/wiki/File:Galaxy_s23%2B.jpg",
+      "license": "https://creativecommons.org/licenses/by-sa/4.0",
+      "licenseLabel": "CC BY-SA 4.0"
+    }
+  ],
+  "ZTE Axon 10 Pro": [
+    {
+      "file": "commons-112674762.jpg",
+      "view": "front",
+      "artist": "Willwongprd",
+      "source": "https://commons.wikimedia.org/wiki/File:Front_of_ZTE_Axon_10_Pro.jpg",
+      "license": "https://creativecommons.org/licenses/by-sa/4.0",
+      "licenseLabel": "CC BY-SA 4.0"
+    }
+  ],
+  "Pixel 10 Pro": [
+    {
+      "file": "commons-175908739.jpg",
+      "view": "front",
+      "artist": "Fabe56",
+      "source": "https://commons.wikimedia.org/wiki/File:Avant_du_Google_Pixel_10_Pro_pierre_de_lune_de_256_Go.jpg",
+      "license": "https://creativecommons.org/licenses/by-sa/4.0",
+      "licenseLabel": "CC BY-SA 4.0"
+    },
+    {
+      "file": "commons-175908734.jpg",
+      "view": "rear",
+      "artist": "Fabe56",
+      "source": "https://commons.wikimedia.org/wiki/File:Arri%C3%A8re_du_Google_Pixel_10_Pro_pierre_de_lune_de_256_Go.jpg",
+      "license": "https://creativecommons.org/licenses/by-sa/4.0",
+      "licenseLabel": "CC BY-SA 4.0"
+    }
+  ],
+  "Honor 300": [
+    {
+      "file": "commons-157404297.jpg",
+      "view": "rear",
+      "artist": "メイド理世",
+      "source": "https://commons.wikimedia.org/wiki/File:Honor_300_(54239551278).jpg",
+      "license": "https://creativecommons.org/licenses/by-sa/2.0",
+      "licenseLabel": "CC BY-SA 2.0"
+    }
+  ],
+  "Honor 300 Pro": [
+    {
+      "file": "commons-157579845.jpg",
+      "view": "rear",
+      "artist": "メイド理世",
+      "source": "https://commons.wikimedia.org/wiki/File:Honor_300_Pro_(54250082623).jpg",
+      "license": "https://creativecommons.org/licenses/by-sa/2.0",
+      "licenseLabel": "CC BY-SA 2.0"
+    }
+  ],
+  "Honor 300 Ultra": [
+    {
+      "file": "commons-157579854.jpg",
+      "view": "rear",
+      "artist": "メイド理世",
+      "source": "https://commons.wikimedia.org/wiki/File:Honor_300_Ultra_(54248943672).jpg",
+      "license": "https://creativecommons.org/licenses/by-sa/2.0",
+      "licenseLabel": "CC BY-SA 2.0"
+    }
+  ],
+  "Honor 90": [
+    {
+      "file": "commons-145578282.jpg",
+      "view": "front",
+      "artist": "メイド理世",
+      "source": "https://commons.wikimedia.org/wiki/File:%E8%8D%A3%E8%80%8090%EF%BC%882024%E5%B9%B42%E6%9C%8820%E6%97%A5%EF%BC%89%EF%BC%881%EF%BC%89.jpg",
+      "license": "https://creativecommons.org/licenses/by-sa/4.0",
+      "licenseLabel": "CC BY-SA 4.0"
+    }
+  ],
+  "Honor GT": [
+    {
+      "file": "commons-164592015.jpg",
+      "view": "rear",
+      "artist": "茅野ふたば",
+      "source": "https://commons.wikimedia.org/wiki/File:Honor_GT_backside_(May_1,_2025).jpg",
+      "license": "https://creativecommons.org/licenses/by-sa/4.0",
+      "licenseLabel": "CC BY-SA 4.0"
+    }
+  ],
+  "Honor Magic Vs3": [
+    {
+      "file": "commons-164592032.jpg",
+      "view": "rear",
+      "artist": "茅野ふたば",
+      "source": "https://commons.wikimedia.org/wiki/File:Honor_Magic_Vs3_backside_(May_1,_2025).jpg",
+      "license": "https://creativecommons.org/licenses/by-sa/4.0",
+      "licenseLabel": "CC BY-SA 4.0"
+    }
+  ],
+  "Honor Magic3 Pro": [
+    {
+      "file": "commons-109232740.jpg",
+      "view": "rear",
+      "artist": "30000lightyears",
+      "source": "https://commons.wikimedia.org/wiki/File:HONOR_Magic_3_Pro_black.jpg",
+      "license": "https://creativecommons.org/licenses/by-sa/4.0",
+      "licenseLabel": "CC BY-SA 4.0"
+    }
+  ],
+  "Xiaomi Mi 9 SE": [
+    {
+      "file": "commons-149043275.jpg",
+      "view": "rear",
+      "artist": "Noahhs4",
+      "source": "https://commons.wikimedia.org/wiki/File:Xiaomi_Mi_9_SE.jpg",
+      "license": "https://creativecommons.org/licenses/by-sa/4.0",
+      "licenseLabel": "CC BY-SA 4.0"
+    }
+  ],
+  "Xiaomi Mi A3": [
+    {
+      "file": "commons-135764503.jpg",
+      "view": "both",
+      "artist": "Rix Morales",
+      "source": "https://commons.wikimedia.org/wiki/File:Xiaomi_Mi_A3_phone.png",
+      "license": "https://creativecommons.org/licenses/by-sa/4.0",
+      "licenseLabel": "CC BY-SA 4.0"
+    }
+  ],
+  "Xiaomi Mi Note 2": [
+    {
+      "file": "commons-172167877.jpg",
+      "view": "rear",
+      "artist": "OnionBulb",
+      "source": "https://commons.wikimedia.org/wiki/File:XiaomiMiNote2back20250810.jpg",
+      "license": "https://creativecommons.org/licenses/by-sa/4.0",
+      "licenseLabel": "CC BY-SA 4.0"
+    }
+  ],
+  "Xiaomi Pocophone F1": [
+    {
+      "file": "commons-75436955.jpg",
+      "view": "front",
+      "artist": "Petar Milošević",
+      "source": "https://commons.wikimedia.org/wiki/File:Xiaomi_Poco_F1_front_view.jpg",
+      "license": "https://creativecommons.org/licenses/by/4.0",
+      "licenseLabel": "CC BY 4.0"
+    },
+    {
+      "file": "commons-74215800.jpg",
+      "view": "rear",
+      "artist": "Petar Milošević",
+      "source": "https://commons.wikimedia.org/wiki/File:Xiaomi_Pocophone_F1.jpg",
+      "license": "https://creativecommons.org/licenses/by-sa/4.0",
+      "licenseLabel": "CC BY-SA 4.0"
+    }
+  ],
+  "Honor Magic7": [
+    {
+      "file": "commons-164592039.jpg",
+      "view": "front",
+      "artist": "茅野ふたば",
+      "source": "https://commons.wikimedia.org/wiki/File:Honor_Magic_7_(May_1,_2025).jpg",
+      "license": "https://creativecommons.org/licenses/by-sa/4.0",
+      "licenseLabel": "CC BY-SA 4.0"
+    }
+  ],
+  "Honor Magic7 Pro": [
+    {
+      "file": "commons-164592036.jpg",
+      "view": "front",
+      "artist": "茅野ふたば",
+      "source": "https://commons.wikimedia.org/wiki/File:Honor_Magic_7_Pro_(May_1,_2025).jpg",
+      "license": "https://creativecommons.org/licenses/by-sa/4.0",
+      "licenseLabel": "CC BY-SA 4.0"
+    }
+  ],
+  "Honor Play 40": [
+    {
+      "file": "commons-145578279.jpg",
+      "view": "rear",
+      "artist": "メイド理世",
+      "source": "https://commons.wikimedia.org/wiki/File:%E8%8D%A3%E8%80%80%E7%95%85%E7%8E%A940%EF%BC%882024%E5%B9%B42%E6%9C%8820%E6%97%A5%EF%BC%89.jpg",
+      "license": "https://creativecommons.org/licenses/by-sa/4.0",
+      "licenseLabel": "CC BY-SA 4.0"
+    }
+  ],
+  "Honor Play 40 Plus": [
+    {
+      "file": "commons-145578277.jpg",
+      "view": "rear",
+      "artist": "メイド理世",
+      "source": "https://commons.wikimedia.org/wiki/File:%E8%8D%A3%E8%80%80%E7%95%85%E7%8E%A940_Plus%EF%BC%882024%E5%B9%B42%E6%9C%8820%E6%97%A5%EF%BC%89.jpg",
+      "license": "https://creativecommons.org/licenses/by-sa/4.0",
+      "licenseLabel": "CC BY-SA 4.0"
+    }
+  ],
+  "Honor Play 50 Plus": [
+    {
+      "file": "commons-145578280.jpg",
+      "view": "front",
+      "artist": "メイド理世",
+      "source": "https://commons.wikimedia.org/wiki/File:%E8%8D%A3%E8%80%80%E7%95%85%E7%8E%A950_Plus%EF%BC%882024%E5%B9%B42%E6%9C%8820%E6%97%A5%EF%BC%89.jpg",
+      "license": "https://creativecommons.org/licenses/by-sa/4.0",
+      "licenseLabel": "CC BY-SA 4.0"
+    }
+  ],
+  "Honor Play 60 Plus": [
+    {
+      "file": "commons-164591999.jpg",
+      "view": "rear",
+      "artist": "茅野ふたば",
+      "source": "https://commons.wikimedia.org/wiki/File:Honor_Play_60_Plus_backside_(May_1,_2025).jpg",
+      "license": "https://creativecommons.org/licenses/by-sa/4.0",
+      "licenseLabel": "CC BY-SA 4.0"
+    }
+  ],
+  "Honor V40 Lite": [
+    {
+      "file": "commons-103236235.jpg",
+      "view": "rear",
+      "artist": "X-SHLIED",
+      "source": "https://commons.wikimedia.org/wiki/File:HONOR_V40_Lite_Luxury_Edition_Back.jpg",
+      "license": "https://creativecommons.org/licenses/by-sa/4.0",
+      "licenseLabel": "CC BY-SA 4.0"
+    }
+  ],
+  "Xiaomi Mi 6": [
+    {
+      "file": "commons-92165462.jpg",
+      "view": "front",
+      "artist": "洛微",
+      "source": "https://commons.wikimedia.org/wiki/File:Mi6_white.jpg",
+      "license": "https://creativecommons.org/licenses/by-sa/4.0",
+      "licenseLabel": "CC BY-SA 4.0"
+    }
+  ],
+  "Xiaomi Mi 8 Pro": [
+    {
+      "file": "commons-188009416.jpg",
+      "view": "front",
+      "artist": "OnionBulb",
+      "source": "https://commons.wikimedia.org/wiki/File:XiaomiMi8ProFront20260405.jpg",
+      "license": "https://creativecommons.org/licenses/by-sa/4.0",
+      "licenseLabel": "CC BY-SA 4.0"
+    },
+    {
+      "file": "commons-80397883.jpg",
+      "view": "rear",
+      "artist": "OnionBulb",
+      "source": "https://commons.wikimedia.org/wiki/File:XiaomiMi8ProBack20190714.jpg",
+      "license": "https://creativecommons.org/licenses/by-sa/4.0",
+      "licenseLabel": "CC BY-SA 4.0"
+    }
+  ],
+  "Xiaomi Mi 9": [
+    {
+      "file": "commons-76787474.jpg",
+      "view": "rear",
+      "artist": "BoyuZhang1998",
+      "source": "https://commons.wikimedia.org/wiki/File:Xiaomi_MI_9_backpanel_blue.jpg",
+      "license": "https://creativecommons.org/licenses/by-sa/4.0",
+      "licenseLabel": "CC BY-SA 4.0"
+    },
+    {
+      "file": "commons-76787401.jpg",
+      "view": "front",
+      "artist": "BoyuZhang1998",
+      "source": "https://commons.wikimedia.org/wiki/File:Xiaomi_MI_9_frontpanel.jpg",
+      "license": "https://creativecommons.org/licenses/by-sa/4.0",
+      "licenseLabel": "CC BY-SA 4.0"
+    }
+  ],
+  "Honor X40": [
+    {
+      "file": "commons-145578288.jpg",
+      "view": "rear",
+      "artist": "メイド理世",
+      "source": "https://commons.wikimedia.org/wiki/File:%E8%8D%A3%E8%80%80X40%EF%BC%882024%E5%B9%B42%E6%9C%8820%E6%97%A5%EF%BC%89.jpg",
+      "license": "https://creativecommons.org/licenses/by-sa/4.0",
+      "licenseLabel": "CC BY-SA 4.0"
+    }
+  ],
+  "Honor X50": [
+    {
+      "file": "commons-145578286.jpg",
+      "view": "front",
+      "artist": "メイド理世",
+      "source": "https://commons.wikimedia.org/wiki/File:%E8%8D%A3%E8%80%80X50%EF%BC%882024%E5%B9%B42%E6%9C%8820%E6%97%A5%EF%BC%89.jpg",
+      "license": "https://creativecommons.org/licenses/by-sa/4.0",
+      "licenseLabel": "CC BY-SA 4.0"
+    }
+  ],
+  "Honor X50i": [
+    {
+      "file": "commons-145578287.jpg",
+      "view": "front",
+      "artist": "メイド理世",
+      "source": "https://commons.wikimedia.org/wiki/File:%E8%8D%A3%E8%80%80X50i%EF%BC%882024%E5%B9%B42%E6%9C%8820%E6%97%A5%EF%BC%89.jpg",
+      "license": "https://creativecommons.org/licenses/by-sa/4.0",
+      "licenseLabel": "CC BY-SA 4.0"
+    }
+  ],
+  "Honor X50i+": [
+    {
+      "file": "commons-145578291.jpg",
+      "view": "front",
+      "artist": "メイド理世",
+      "source": "https://commons.wikimedia.org/wiki/File:%E8%8D%A3%E8%80%80X50i%2B%EF%BC%882024%E5%B9%B42%E6%9C%8820%E6%97%A5%EF%BC%89.jpg",
+      "license": "https://creativecommons.org/licenses/by-sa/4.0",
+      "licenseLabel": "CC BY-SA 4.0"
+    }
+  ],
+  "Honor X60": [
+    {
+      "file": "commons-164591996.jpg",
+      "view": "rear",
+      "artist": "茅野ふたば",
+      "source": "https://commons.wikimedia.org/wiki/File:Honor_X60_backside_(May_1,_2025).jpg",
+      "license": "https://creativecommons.org/licenses/by-sa/4.0",
+      "licenseLabel": "CC BY-SA 4.0"
+    }
+  ],
+  "Honor X60 Pro": [
+    {
+      "file": "commons-164591992.jpg",
+      "view": "rear",
+      "artist": "茅野ふたば",
+      "source": "https://commons.wikimedia.org/wiki/File:Honor_X60_Pro_backside_(May_1,_2025).jpg",
+      "license": "https://creativecommons.org/licenses/by-sa/4.0",
+      "licenseLabel": "CC BY-SA 4.0"
+    }
+  ],
+  "Honor X60i": [
+    {
+      "file": "commons-153471090.jpg",
+      "view": "rear",
+      "artist": "メイド理世",
+      "source": "https://commons.wikimedia.org/wiki/File:Back_view_of_Honor_X60i_Black.jpg",
+      "license": "https://creativecommons.org/licenses/by-sa/4.0",
+      "licenseLabel": "CC BY-SA 4.0"
+    }
+  ],
+  "Honor X9b": [
+    {
+      "file": "commons-174639774.jpg",
+      "view": "rear",
+      "artist": "Ahmetiliyus",
+      "source": "https://commons.wikimedia.org/wiki/File:Honor_X9b.jpg",
+      "license": "https://creativecommons.org/licenses/by/4.0",
+      "licenseLabel": "CC BY 4.0"
+    }
+  ],
+  "Huawei Ascend P6": [
+    {
+      "file": "commons-51058666.jpg",
+      "view": "front",
+      "artist": "Maurizio Pesce from Milan, Italia",
+      "source": "https://commons.wikimedia.org/wiki/File:Huawei_Ascend_P6_(12436902665).jpg",
+      "license": "https://creativecommons.org/licenses/by/2.0",
+      "licenseLabel": "CC BY 2.0"
+    }
+  ],
+  "Huawei Ascend P7": [
+    {
+      "file": "commons-53777838.jpg",
+      "view": "front",
+      "artist": "Matej.vondracek",
+      "source": "https://commons.wikimedia.org/wiki/File:Huawei_P7.jpg",
+      "license": "https://creativecommons.org/licenses/by-sa/4.0",
+      "licenseLabel": "CC BY-SA 4.0"
+    }
+  ],
+  "Huawei Mate 10": [
+    {
+      "file": "commons-64717468.jpg",
+      "view": "front",
+      "artist": "Lenovotcldellhp",
+      "source": "https://commons.wikimedia.org/wiki/File:HUAWEI_Mate10.jpg",
+      "license": "https://creativecommons.org/licenses/by-sa/4.0",
+      "licenseLabel": "CC BY-SA 4.0"
+    }
+  ],
+  "Huawei Mate 10 Lite": [
+    {
+      "file": "commons-175438479.jpg",
+      "view": "rear",
+      "artist": "© Raimond Spekking / CC BY-SA 4.0 (via Wikimedia Commons)",
+      "source": "https://commons.wikimedia.org/wiki/File:Huawei_Mate_10_Lite-3832.jpg",
+      "license": "https://creativecommons.org/licenses/by-sa/4.0",
+      "licenseLabel": "CC BY-SA 4.0"
+    }
+  ],
+  "Xiaomi Mi 11 Ultra": [
+    {
+      "file": "commons-103166286.jpg",
+      "view": "rear",
+      "artist": "X-SHLIED",
+      "source": "https://commons.wikimedia.org/wiki/File:%E5%B0%8F%E7%B1%B311_Ultra.jpg",
+      "license": "https://creativecommons.org/licenses/by-sa/4.0",
+      "licenseLabel": "CC BY-SA 4.0"
+    },
+    {
+      "file": "commons-102793726.jpg",
+      "view": "front",
+      "artist": "人工知能",
+      "source": "https://commons.wikimedia.org/wiki/File:Mi_11_Ultra_front.jpg",
+      "license": "https://creativecommons.org/licenses/by-sa/4.0",
+      "licenseLabel": "CC BY-SA 4.0"
+    }
+  ],
+  "Xiaomi Mi 4": [
+    {
+      "file": "commons-35103481.jpg",
+      "view": "front",
+      "artist": "Vernon Chan",
+      "source": "https://commons.wikimedia.org/wiki/File:Xiaomi_Mi_4.jpg",
+      "license": "https://creativecommons.org/licenses/by/2.0",
+      "licenseLabel": "CC BY 2.0"
+    }
+  ],
+  "Xiaomi Mi 4i": [
+    {
+      "file": "commons-200981300.jpg",
+      "view": "front",
+      "artist": "Gpkp",
+      "source": "https://commons.wikimedia.org/wiki/File:Xiaomi_Mi_4i_(03).jpg",
+      "license": "https://creativecommons.org/licenses/by-sa/4.0",
+      "licenseLabel": "CC BY-SA 4.0"
+    }
+  ],
+  "Xiaomi Mi 5": [
+    {
+      "file": "commons-148363110.jpg",
+      "view": "both",
+      "artist": "Maurizio Pesce from Milan, Italia",
+      "source": "https://commons.wikimedia.org/wiki/File:Xiaomi_Mi_5_(26666515916)_(rotated).jpg",
+      "license": "https://creativecommons.org/licenses/by/2.0",
+      "licenseLabel": "CC BY 2.0"
+    }
+  ],
+  "Huawei Mate 20 Pro": [
+    {
+      "file": "commons-137528392.jpg",
+      "view": "rear",
+      "artist": "とらもん192",
+      "source": "https://commons.wikimedia.org/wiki/File:Huawei_Mate_20_Pro_(LYA-L09)_Backside.jpg",
+      "license": "https://creativecommons.org/licenses/by/4.0",
+      "licenseLabel": "CC BY 4.0"
+    }
+  ],
+  "Huawei Mate 30": [
+    {
+      "file": "commons-87614218.jpg",
+      "view": "rear",
+      "artist": "Bindydad123",
+      "source": "https://commons.wikimedia.org/wiki/File:Huawei_Mate_30_Rear_(1).jpg",
+      "license": "https://creativecommons.org/licenses/by-sa/4.0",
+      "licenseLabel": "CC BY-SA 4.0"
+    }
+  ],
+  "Huawei Mate 30 Pro": [
+    {
+      "file": "commons-84952603.jpg",
+      "view": "rear",
+      "artist": "Bindydad123",
+      "source": "https://commons.wikimedia.org/wiki/File:Huawei_Mate_30_Pro_(2).jpg",
+      "license": "https://creativecommons.org/licenses/by-sa/4.0",
+      "licenseLabel": "CC BY-SA 4.0"
+    }
+  ],
+  "Huawei Mate 40": [
+    {
+      "file": "commons-103176872.jpg",
+      "view": "rear",
+      "artist": "X-SHLIED",
+      "source": "https://commons.wikimedia.org/wiki/File:Huawei_Mate_40_White_back.jpg",
+      "license": "https://creativecommons.org/licenses/by-sa/4.0",
+      "licenseLabel": "CC BY-SA 4.0"
+    }
+  ],
+  "Huawei Mate 40 Pro": [
+    {
+      "file": "commons-97272813.jpg",
+      "view": "rear",
+      "artist": "30000lightyears",
+      "source": "https://commons.wikimedia.org/wiki/File:HuaweI_Mate_40_Pro_orange.jpg",
+      "license": "https://creativecommons.org/licenses/by-sa/4.0",
+      "licenseLabel": "CC BY-SA 4.0"
+    }
+  ],
+  "Huawei Mate 50 Pro": [
+    {
+      "file": "commons-136737433.jpg",
+      "view": "rear",
+      "artist": "Tuqoday",
+      "source": "https://commons.wikimedia.org/wiki/File:%E5%8D%8E%E4%B8%BAMate50_Pro%E5%86%B0%E9%9C%9C%E9%93%B6.jpg",
+      "license": "https://creativecommons.org/licenses/by-sa/4.0",
+      "licenseLabel": "CC BY-SA 4.0"
+    }
+  ],
+  "Huawei Mate 60": [
+    {
+      "file": "commons-145795224.jpg",
+      "view": "front",
+      "artist": "メイド理世",
+      "source": "https://commons.wikimedia.org/wiki/File:Huawei_Mate_60_(7).jpg",
+      "license": "https://creativecommons.org/licenses/by-sa/4.0",
+      "licenseLabel": "CC BY-SA 4.0"
+    },
+    {
+      "file": "commons-145795221.jpg",
+      "view": "rear",
+      "artist": "メイド理世",
+      "source": "https://commons.wikimedia.org/wiki/File:Huawei_Mate_60_(5).jpg",
+      "license": "https://creativecommons.org/licenses/by-sa/4.0",
+      "licenseLabel": "CC BY-SA 4.0"
+    }
+  ],
+  "Huawei Mate 60 Pro": [
+    {
+      "file": "commons-145795222.jpg",
+      "view": "rear",
+      "artist": "メイド理世",
+      "source": "https://commons.wikimedia.org/wiki/File:Huawei_Mate_60_(6).jpg",
+      "license": "https://creativecommons.org/licenses/by-sa/4.0",
+      "licenseLabel": "CC BY-SA 4.0"
+    }
+  ],
+  "Huawei Mate 60 Pro+": [
+    {
+      "file": "commons-152478349.jpg",
+      "view": "rear",
+      "artist": "毕明明",
+      "source": "https://commons.wikimedia.org/wiki/File:HUAWEI_Mate_60_Pro%2B_20240910_002.jpg",
+      "license": "https://creativecommons.org/licenses/by-sa/4.0",
+      "licenseLabel": "CC BY-SA 4.0"
+    }
+  ],
+  "Xiaomi 15": [
+    {
+      "file": "commons-157255664.jpg",
+      "view": "front",
+      "artist": "茅野ふたば",
+      "source": "https://commons.wikimedia.org/wiki/File:Xiaomi_15_(2).jpg",
+      "license": "https://creativecommons.org/licenses/by-sa/4.0",
+      "licenseLabel": "CC BY-SA 4.0"
+    }
+  ],
+  "Xiaomi 15 Pro": [
+    {
+      "file": "commons-157255668.jpg",
+      "view": "front",
+      "artist": "茅野ふたば",
+      "source": "https://commons.wikimedia.org/wiki/File:Xiaomi_15_Pro_(2).jpg",
+      "license": "https://creativecommons.org/licenses/by-sa/4.0",
+      "licenseLabel": "CC BY-SA 4.0"
+    }
+  ],
+  "Xiaomi 15 Ultra": [
+    {
+      "file": "commons-161105044.jpg",
+      "view": "rear",
+      "artist": "毕明明",
+      "source": "https://commons.wikimedia.org/wiki/File:Xiaomi_15_Ultra_002.jpg",
+      "license": "https://creativecommons.org/licenses/by-sa/4.0",
+      "licenseLabel": "CC BY-SA 4.0"
+    }
+  ],
+  "Xiaomi Civi": [
+    {
+      "file": "commons-117583627.jpg",
+      "view": "rear",
+      "artist": "洛微",
+      "source": "https://commons.wikimedia.org/wiki/File:Xiaomi_Civi_Back.jpg",
+      "license": "https://creativecommons.org/licenses/by-sa/4.0",
+      "licenseLabel": "CC BY-SA 4.0"
+    }
+  ],
+  "Xiaomi Civi 4 Pro": [
+    {
+      "file": "commons-157255658.jpg",
+      "view": "rear",
+      "artist": "茅野ふたば",
+      "source": "https://commons.wikimedia.org/wiki/File:Xiaomi_Civi_4_Pro_(1).jpg",
+      "license": "https://creativecommons.org/licenses/by-sa/4.0",
+      "licenseLabel": "CC BY-SA 4.0"
+    }
+  ],
+  "Xiaomi Mi 10 Ultra": [
+    {
+      "file": "commons-99386040.jpg",
+      "view": "rear",
+      "artist": "30000lightyears",
+      "source": "https://commons.wikimedia.org/wiki/File:Xiaomi_Mi_10_Ultra_back.jpg",
+      "license": "https://creativecommons.org/licenses/by-sa/4.0",
+      "licenseLabel": "CC BY-SA 4.0"
+    }
+  ],
+  "Xiaomi Mi 10S": [
+    {
+      "file": "commons-155096729.jpg",
+      "view": "rear",
+      "artist": "Ua86",
+      "source": "https://commons.wikimedia.org/wiki/File:MI10S.jpg",
+      "license": "https://creativecommons.org/licenses/by-sa/4.0",
+      "licenseLabel": "CC BY-SA 4.0"
+    }
+  ],
+  "Xiaomi Mi 11 Lite": [
+    {
+      "file": "commons-113480076.jpg",
+      "view": "front",
+      "artist": "KongWuood Hangi 1219",
+      "source": "https://commons.wikimedia.org/wiki/File:HK_MK_Mongkok_Nathan_Road_XiaoMi_Store_smart_phone_Mi_11_Lite_testing_macro_standard_n_wide_lens_effects_December_2021_RedMi_02.jpg",
+      "license": "https://creativecommons.org/licenses/by-sa/4.0",
+      "licenseLabel": "CC BY-SA 4.0"
+    }
+  ],
+  "Xiaomi Mi 11 Pro": [
+    {
+      "file": "commons-106425824.jpg",
+      "view": "rear",
+      "artist": "30000lightyears",
+      "source": "https://commons.wikimedia.org/wiki/File:Mi_11_Pro_purple_back.jpg",
+      "license": "https://creativecommons.org/licenses/by-sa/4.0",
+      "licenseLabel": "CC BY-SA 4.0"
+    },
+    {
+      "file": "commons-102794165.jpg",
+      "view": "front",
+      "artist": "人工知能",
+      "source": "https://commons.wikimedia.org/wiki/File:Mi_11_Pro_front.jpg",
+      "license": "https://creativecommons.org/licenses/by-sa/4.0",
+      "licenseLabel": "CC BY-SA 4.0"
+    }
+  ],
+  "Huawei Mate 70 Pro+": [
+    {
+      "file": "commons-155907817.jpg",
+      "view": "rear",
+      "artist": "毕明明",
+      "source": "https://commons.wikimedia.org/wiki/File:HUAWEI_Mate_70_Pro%2B_002.jpg",
+      "license": "https://creativecommons.org/licenses/by-sa/4.0",
+      "licenseLabel": "CC BY-SA 4.0"
+    },
+    {
+      "file": "commons-155907727.jpg",
+      "view": "front",
+      "artist": "毕明明",
+      "source": "https://commons.wikimedia.org/wiki/File:HUAWEI_Mate_70_Pro%2B_001.jpg",
+      "license": "https://creativecommons.org/licenses/by-sa/4.0",
+      "licenseLabel": "CC BY-SA 4.0"
+    }
+  ],
+  "Huawei Mate X5": [
+    {
+      "file": "commons-152477776.jpg",
+      "view": "rear",
+      "artist": "毕明明",
+      "source": "https://commons.wikimedia.org/wiki/File:HUAWEI_Mate_X5_20240910_004.jpg",
+      "license": "https://creativecommons.org/licenses/by-sa/4.0",
+      "licenseLabel": "CC BY-SA 4.0"
+    }
+  ],
+  "Huawei Mate X6": [
+    {
+      "file": "commons-156283398.jpg",
+      "view": "rear",
+      "artist": "茅野ふたば",
+      "source": "https://commons.wikimedia.org/wiki/File:Huawei_Mate_X6_Red_(2024-11-30).jpg",
+      "license": "https://creativecommons.org/licenses/by/4.0",
+      "licenseLabel": "CC BY 4.0"
+    }
+  ],
+  "Huawei P10": [
+    {
+      "file": "commons-60540129.jpg",
+      "view": "front",
+      "artist": "Petar Milošević",
+      "source": "https://commons.wikimedia.org/wiki/File:Huawei_P10_front.jpg",
+      "license": "https://creativecommons.org/licenses/by-sa/4.0",
+      "licenseLabel": "CC BY-SA 4.0"
+    }
+  ],
+  "Huawei P20 Pro": [
+    {
+      "file": "commons-68691031.jpg",
+      "view": "rear",
+      "artist": "[Kārlis Dambrāns]",
+      "source": "https://commons.wikimedia.org/wiki/File:Huawei_P20_Pro.jpg",
+      "license": "https://creativecommons.org/licenses/by-sa/4.0",
+      "licenseLabel": "CC BY-SA 4.0"
+    }
+  ],
+  "Huawei P30": [
+    {
+      "file": "commons-77583183.jpg",
+      "view": "rear",
+      "artist": "TGspot - (Huawei P30)",
+      "source": "https://commons.wikimedia.org/wiki/File:Huawei_P30_camera.jpg",
+      "license": "https://creativecommons.org/licenses/by-sa/4.0",
+      "licenseLabel": "CC BY-SA 4.0"
+    }
+  ],
+  "Huawei P30 lite": [
+    {
+      "file": "commons-92599809.jpg",
+      "view": "rear",
+      "artist": "EEIM",
+      "source": "https://commons.wikimedia.org/wiki/File:Huawei_P30_lite_atr%C3%A1s.jpg",
+      "license": "https://creativecommons.org/licenses/by-sa/4.0",
+      "licenseLabel": "CC BY-SA 4.0"
+    },
+    {
+      "file": "commons-92599514.jpg",
+      "view": "front",
+      "artist": "EEIM",
+      "source": "https://commons.wikimedia.org/wiki/File:Huawei_P30_lite.jpg",
+      "license": "https://creativecommons.org/licenses/by-sa/4.0",
+      "licenseLabel": "CC BY-SA 4.0"
+    }
+  ],
+  "Huawei P8": [
+    {
+      "file": "commons-50996101.jpg",
+      "view": "rear",
+      "artist": "Maurizio Pesce from Milan, Italia",
+      "source": "https://commons.wikimedia.org/wiki/File:Huawei_P8_smartphone_(16975244078).jpg",
+      "license": "https://creativecommons.org/licenses/by/2.0",
+      "licenseLabel": "CC BY 2.0"
+    },
+    {
+      "file": "commons-50996092.jpg",
+      "view": "front",
+      "artist": "Maurizio Pesce from Milan, Italia",
+      "source": "https://commons.wikimedia.org/wiki/File:Huawei_P8_smartphone_(16975510790).jpg",
+      "license": "https://creativecommons.org/licenses/by/2.0",
+      "licenseLabel": "CC BY 2.0"
+    }
+  ],
+  "Huawei P9": [
+    {
+      "file": "commons-55560858.jpg",
+      "view": "rear",
+      "artist": "Teemeah",
+      "source": "https://commons.wikimedia.org/wiki/File:Huawei_p9_back.jpg",
+      "license": "https://creativecommons.org/licenses/by-sa/3.0",
+      "licenseLabel": "CC BY-SA 3.0"
+    }
+  ],
+  "Huawei Pura 70": [
+    {
+      "file": "commons-153471023.jpg",
+      "view": "rear",
+      "artist": "メイド理世",
+      "source": "https://commons.wikimedia.org/wiki/File:Back_view_of_Huawei_Pura_70_Black.jpg",
+      "license": "https://creativecommons.org/licenses/by-sa/4.0",
+      "licenseLabel": "CC BY-SA 4.0"
+    }
+  ],
+  "Huawei Pura 70 Pro": [
+    {
+      "file": "commons-147831137.jpg",
+      "view": "rear",
+      "artist": "X-SHLIED",
+      "source": "https://commons.wikimedia.org/wiki/File:HUAWEI_Pura_70_Pro_Black_Back.jpg",
+      "license": "https://creativecommons.org/licenses/by/4.0",
+      "licenseLabel": "CC BY 4.0"
+    }
+  ],
+  "Huawei Pura 70 Ultra": [
+    {
+      "file": "commons-149203242.jpg",
+      "view": "rear",
+      "artist": "HundenvonPenang",
+      "source": "https://commons.wikimedia.org/wiki/File:Huawei_Pura_70_Ultra.jpg",
+      "license": "https://creativecommons.org/licenses/by-sa/4.0",
+      "licenseLabel": "CC BY-SA 4.0"
+    }
+  ],
+  "Huawei Pura X": [
+    {
+      "file": "commons-162553342.jpg",
+      "view": "front",
+      "artist": "茅野ふたば",
+      "source": "https://commons.wikimedia.org/wiki/File:Huawei_Store,_Guangdong,_Dongguan_(March_21,_2025)_(2).jpg",
+      "license": "https://creativecommons.org/licenses/by-sa/4.0",
+      "licenseLabel": "CC BY-SA 4.0"
+    }
+  ],
+  "Nothing CMF Phone 1": [
+    {
+      "file": "commons-173786435.jpg",
+      "view": "rear",
+      "artist": "Saketh938",
+      "source": "https://commons.wikimedia.org/wiki/File:CMF_Phone_1_(cropped).jpg",
+      "license": "https://creativecommons.org/licenses/by-sa/4.0",
+      "licenseLabel": "CC BY-SA 4.0"
+    }
+  ],
+  "OPPO Find N2": [
+    {
+      "file": "commons-145578262.jpg",
+      "view": "front",
+      "artist": "メイド理世",
+      "source": "https://commons.wikimedia.org/wiki/File:OPPO_Find_N2%EF%BC%882024%E5%B9%B42%E6%9C%8820%E6%97%A5%EF%BC%89.jpg",
+      "license": "https://creativecommons.org/licenses/by-sa/4.0",
+      "licenseLabel": "CC BY-SA 4.0"
+    }
+  ],
+  "OnePlus 13R": [
+    {
+      "file": "commons-176620526.jpg",
+      "view": "rear",
+      "artist": "Maksdroider",
+      "source": "https://commons.wikimedia.org/wiki/File:OnePlus_13R_back.jpg",
+      "license": "https://creativecommons.org/licenses/by-sa/4.0",
+      "licenseLabel": "CC BY-SA 4.0"
+    }
+  ],
+  "OnePlus 3": [
+    {
+      "file": "commons-53543744.jpg",
+      "view": "rear",
+      "artist": "Mateusz Bąk",
+      "source": "https://commons.wikimedia.org/wiki/File:OnePlus_3_ty%C5%82.jpg",
+      "license": "https://creativecommons.org/licenses/by-sa/4.0",
+      "licenseLabel": "CC BY-SA 4.0"
+    },
+    {
+      "file": "commons-53543743.jpg",
+      "view": "front",
+      "artist": "Mateusz Bąk",
+      "source": "https://commons.wikimedia.org/wiki/File:OnePlus_3_front.jpg",
+      "license": "https://creativecommons.org/licenses/by-sa/4.0",
+      "licenseLabel": "CC BY-SA 4.0"
+    }
+  ],
+  "OnePlus 3T": [
+    {
+      "file": "commons-91921090.jpg",
+      "view": "front",
+      "artist": "Dienthoaiquangcao80",
+      "source": "https://commons.wikimedia.org/wiki/File:OnePlus_3T.jpg",
+      "license": "https://creativecommons.org/licenses/by-sa/4.0",
+      "licenseLabel": "CC BY-SA 4.0"
+    }
+  ],
+  "OnePlus 5T": [
+    {
+      "file": "commons-69431362.jpg",
+      "view": "front",
+      "artist": "Luclu7",
+      "source": "https://commons.wikimedia.org/wiki/File:OnePlus_5T.jpg",
+      "license": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "licenseLabel": "CC0"
+    },
+    {
+      "file": "commons-64948887.jpg",
+      "view": "rear",
+      "artist": "Rackham",
+      "source": "https://commons.wikimedia.org/wiki/File:Oneplus_5T_back_panel.jpg",
+      "license": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "licenseLabel": "CC0"
+    }
+  ],
+  "OnePlus 6T": [
+    {
+      "file": "commons-153446818.jpg",
+      "view": "rear",
+      "artist": "TimotheusB",
+      "source": "https://commons.wikimedia.org/wiki/File:Oneplus6t_back.jpg",
+      "license": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "licenseLabel": "CC0"
+    },
+    {
+      "file": "commons-153446817.jpg",
+      "view": "front",
+      "artist": "TimotheusB",
+      "source": "https://commons.wikimedia.org/wiki/File:Oneplus6t_front.jpg",
+      "license": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "licenseLabel": "CC0"
+    }
+  ],
+  "OnePlus 7": [
+    {
+      "file": "commons-82816048.jpg",
+      "view": "front",
+      "artist": "RaBiTeC",
+      "source": "https://commons.wikimedia.org/wiki/File:OnePlus_7.jpg",
+      "license": "https://creativecommons.org/licenses/by-sa/4.0",
+      "licenseLabel": "CC BY-SA 4.0"
+    }
+  ],
+  "OnePlus 7 Pro": [
+    {
+      "file": "commons-87293916.jpg",
+      "view": "rear",
+      "artist": "Thilo Parg",
+      "source": "https://commons.wikimedia.org/wiki/File:Oneplus_7_Pro_back_2019.jpg",
+      "license": "https://creativecommons.org/licenses/by-sa/4.0",
+      "licenseLabel": "CC BY-SA 4.0"
+    },
+    {
+      "file": "commons-87292847.jpg",
+      "view": "front",
+      "artist": "Thilo Parg",
+      "source": "https://commons.wikimedia.org/wiki/File:Oneplus_7_Pro_2019.jpg",
+      "license": "https://creativecommons.org/licenses/by-sa/4.0",
+      "licenseLabel": "CC BY-SA 4.0"
+    }
+  ],
+  "Xiaomi 14T Pro": [
+    {
+      "file": "commons-163459552.jpg",
+      "view": "rear",
+      "artist": "RuinDig/Yuki Uchida",
+      "source": "https://commons.wikimedia.org/wiki/File:Xiaomi-14T-Pro---RuinDig_008.jpg",
+      "license": "https://creativecommons.org/licenses/by/4.0",
+      "licenseLabel": "CC BY 4.0"
+    },
+    {
+      "file": "commons-163461413.jpg",
+      "view": "front",
+      "artist": "RuinDig/Yuki Uchida",
+      "source": "https://commons.wikimedia.org/wiki/File:Xiaomi-14T-Pro---RuinDig_049.jpg",
+      "license": "https://creativecommons.org/licenses/by/4.0",
+      "licenseLabel": "CC BY 4.0"
+    }
+  ],
+  "Xiaomi 12": [
+    {
+      "file": "commons-116932083.jpg",
+      "view": "front",
+      "artist": "洛微",
+      "source": "https://commons.wikimedia.org/wiki/File:Xiaomi_12.jpg",
+      "license": "https://creativecommons.org/licenses/by-sa/4.0",
+      "licenseLabel": "CC BY-SA 4.0"
+    },
+    {
+      "file": "commons-116932081.jpg",
+      "view": "rear",
+      "artist": "洛微",
+      "source": "https://commons.wikimedia.org/wiki/File:The_back_of_Xiaomi_12.jpg",
+      "license": "https://creativecommons.org/licenses/by-sa/4.0",
+      "licenseLabel": "CC BY-SA 4.0"
+    }
+  ],
+  "Xiaomi 12 Lite": [
+    {
+      "file": "commons-125709439.jpg",
+      "view": "rear",
+      "artist": "Maksdroider",
+      "source": "https://commons.wikimedia.org/wiki/File:Xiaomi_12_Lite_colors.jpg",
+      "license": "https://creativecommons.org/licenses/by-sa/4.0",
+      "licenseLabel": "CC BY-SA 4.0"
+    }
+  ],
+  "Xiaomi 12X": [
+    {
+      "file": "commons-120797816.jpg",
+      "view": "front",
+      "artist": "Maksdroider",
+      "source": "https://commons.wikimedia.org/wiki/File:Xiaomi_12X_front.jpg",
+      "license": "https://creativecommons.org/licenses/by-sa/4.0",
+      "licenseLabel": "CC BY-SA 4.0"
+    }
+  ],
+  "Xiaomi 13": [
+    {
+      "file": "commons-133498321.jpg",
+      "view": "front",
+      "artist": "Maksdroider",
+      "source": "https://commons.wikimedia.org/wiki/File:Xiaomi_13_front.jpg",
+      "license": "https://creativecommons.org/licenses/by-sa/4.0",
+      "licenseLabel": "CC BY-SA 4.0"
+    }
+  ],
+  "Xiaomi 13 Lite": [
+    {
+      "file": "commons-133498319.jpg",
+      "view": "rear",
+      "artist": "Maksdroider",
+      "source": "https://commons.wikimedia.org/wiki/File:Xiaomi_13_Lite_back.jpg",
+      "license": "https://creativecommons.org/licenses/by-sa/4.0",
+      "licenseLabel": "CC BY-SA 4.0"
+    }
+  ],
+  "Xiaomi 14 Pro": [
+    {
+      "file": "commons-139607658.jpg",
+      "view": "front",
+      "artist": "HualinXMN",
+      "source": "https://commons.wikimedia.org/wiki/File:23116PN5BC.jpg",
+      "license": "https://creativecommons.org/licenses/by-sa/4.0",
+      "licenseLabel": "CC BY-SA 4.0"
+    }
+  ],
+  "OnePlus 8 Pro": [
+    {
+      "file": "commons-91129812.jpg",
+      "view": "front",
+      "artist": "Pluckerwank",
+      "source": "https://commons.wikimedia.org/wiki/File:OnePlus_8_Pro.jpg",
+      "license": "https://creativecommons.org/licenses/by-sa/4.0",
+      "licenseLabel": "CC BY-SA 4.0"
+    }
+  ],
+  "OnePlus 8T": [
+    {
+      "file": "commons-96149314.jpg",
+      "view": "front",
+      "artist": "Easterlies",
+      "source": "https://commons.wikimedia.org/wiki/File:OnePlus_8T.jpg",
+      "license": "https://creativecommons.org/licenses/by-sa/4.0",
+      "licenseLabel": "CC BY-SA 4.0"
+    }
+  ],
+  "OnePlus 9 Pro": [
+    {
+      "file": "commons-102858302.jpg",
+      "view": "rear",
+      "artist": "金琛玮",
+      "source": "https://commons.wikimedia.org/wiki/File:OnePlus_9_Pro_back.jpg",
+      "license": "https://creativecommons.org/licenses/by-sa/4.0",
+      "licenseLabel": "CC BY-SA 4.0"
+    }
+  ],
+  "OnePlus Ace 3": [
+    {
+      "file": "commons-153611522.jpg",
+      "view": "front",
+      "artist": "X-SHLIED",
+      "source": "https://commons.wikimedia.org/wiki/File:OnePlus_Ace_3_Black.jpg",
+      "license": "https://creativecommons.org/licenses/by-sa/4.0",
+      "licenseLabel": "CC BY-SA 4.0"
+    },
+    {
+      "file": "commons-153607564.jpg",
+      "view": "rear",
+      "artist": "X-SHLIED",
+      "source": "https://commons.wikimedia.org/wiki/File:OnePlus_Ace_3_Black_Back.jpg",
+      "license": "https://creativecommons.org/licenses/by-sa/4.0",
+      "licenseLabel": "CC BY-SA 4.0"
+    }
+  ],
+  "OnePlus Ace 5": [
+    {
+      "file": "commons-166049228.jpg",
+      "view": "rear",
+      "artist": "X-SHLIED",
+      "source": "https://commons.wikimedia.org/wiki/File:OnePlus_Ace_5_Back.png",
+      "license": "https://creativecommons.org/licenses/by/4.0",
+      "licenseLabel": "CC BY 4.0"
+    }
+  ],
+  "OnePlus Nord": [
+    {
+      "file": "commons-180130336.jpg",
+      "view": "front",
+      "artist": "Gannu03",
+      "source": "https://commons.wikimedia.org/wiki/File:OnePlus_Nord_smartphone_displaying_Android_home_screen.jpg",
+      "license": "https://creativecommons.org/licenses/by-sa/4.0",
+      "licenseLabel": "CC BY-SA 4.0"
+    },
+    {
+      "file": "commons-149969722.jpg",
+      "view": "rear",
+      "artist": "Gannu03",
+      "source": "https://commons.wikimedia.org/wiki/File:Oneplus_Nord.jpg",
+      "license": "https://creativecommons.org/licenses/by-sa/4.0",
+      "licenseLabel": "CC BY-SA 4.0"
+    }
+  ],
+  "OnePlus One": [
+    {
+      "file": "commons-36151387.jpg",
+      "view": "rear",
+      "artist": "Justin Ormont",
+      "source": "https://commons.wikimedia.org/wiki/File:OnePlus_One_64_GB.JPG",
+      "license": "https://creativecommons.org/licenses/by/4.0",
+      "licenseLabel": "CC BY 4.0"
+    }
+  ],
+  "OnePlus Open": [
+    {
+      "file": "commons-139641217.jpg",
+      "view": "rear",
+      "artist": "Miyako Fujimiya",
+      "source": "https://commons.wikimedia.org/wiki/File:OnePlus_Open.jpg",
+      "license": "https://creativecommons.org/licenses/by-sa/4.0",
+      "licenseLabel": "CC BY-SA 4.0"
+    }
+  ],
+  "OnePlus X": [
+    {
+      "file": "commons-71703870.jpg",
+      "view": "front",
+      "artist": "jan_ehr",
+      "source": "https://commons.wikimedia.org/wiki/File:OnePlus_X.jpg",
+      "license": "https://creativecommons.org/licenses/by/2.0",
+      "licenseLabel": "CC BY 2.0"
+    }
+  ],
+  "POCO M5": [
+    {
+      "file": "commons-125709437.jpg",
+      "view": "rear",
+      "artist": "Maksdroider",
+      "source": "https://commons.wikimedia.org/wiki/File:POCO_M5_back.jpg",
+      "license": "https://creativecommons.org/licenses/by-sa/4.0",
+      "licenseLabel": "CC BY-SA 4.0"
+    },
+    {
+      "file": "commons-125709436.jpg",
+      "view": "front",
+      "artist": "Maksdroider",
+      "source": "https://commons.wikimedia.org/wiki/File:POCO_M5_front.jpg",
+      "license": "https://creativecommons.org/licenses/by-sa/4.0",
+      "licenseLabel": "CC BY-SA 4.0"
+    }
+  ],
+  "POCO X3 Pro": [
+    {
+      "file": "commons-107701484.jpg",
+      "view": "rear",
+      "artist": "LOOOKI",
+      "source": "https://commons.wikimedia.org/wiki/File:Poco_X3_Pro.jpg",
+      "license": "https://creativecommons.org/licenses/by-sa/4.0",
+      "licenseLabel": "CC BY-SA 4.0"
+    }
+  ],
+  "Realme 6": [
+    {
+      "file": "commons-92233493.jpg",
+      "view": "front",
+      "artist": "GangsterToad",
+      "source": "https://commons.wikimedia.org/wiki/File:Realme_6_White.jpg",
+      "license": "https://creativecommons.org/licenses/by-sa/4.0",
+      "licenseLabel": "CC BY-SA 4.0"
+    }
+  ],
+  "Realme 7": [
+    {
+      "file": "commons-101390250.jpg",
+      "view": "rear",
+      "artist": "Adnan Bukvic",
+      "source": "https://commons.wikimedia.org/wiki/File:Realme7mistwhite.jpg",
+      "license": "https://creativecommons.org/licenses/by-sa/4.0",
+      "licenseLabel": "CC BY-SA 4.0"
+    }
+  ],
+  "Realme 9": [
+    {
+      "file": "commons-131235651.jpg",
+      "view": "rear",
+      "artist": "Maksdroider",
+      "source": "https://commons.wikimedia.org/wiki/File:Realme_9_back.jpg",
+      "license": "https://creativecommons.org/licenses/by-sa/4.0",
+      "licenseLabel": "CC BY-SA 4.0"
+    },
+    {
+      "file": "commons-131235650.jpg",
+      "view": "front",
+      "artist": "Maksdroider",
+      "source": "https://commons.wikimedia.org/wiki/File:Realme_9_front.jpg",
+      "license": "https://creativecommons.org/licenses/by-sa/4.0",
+      "licenseLabel": "CC BY-SA 4.0"
+    }
+  ],
+  "Realme C33": [
+    {
+      "file": "commons-203338102.jpg",
+      "view": "rear",
+      "artist": "Issuial",
+      "source": "https://commons.wikimedia.org/wiki/File:Realme_C33.png",
+      "license": "https://creativecommons.org/licenses/by/4.0",
+      "licenseLabel": "CC BY 4.0"
+    }
+  ],
+  "Realme C35": [
+    {
+      "file": "commons-127218339.jpg",
+      "view": "rear",
+      "artist": "Maksdroider",
+      "source": "https://commons.wikimedia.org/wiki/File:Back_of_realme_C35.jpg",
+      "license": "https://creativecommons.org/licenses/by-sa/4.0",
+      "licenseLabel": "CC BY-SA 4.0"
+    },
+    {
+      "file": "commons-127218338.jpg",
+      "view": "front",
+      "artist": "Maksdroider",
+      "source": "https://commons.wikimedia.org/wiki/File:Front_of_realme_C35.jpg",
+      "license": "https://creativecommons.org/licenses/by-sa/4.0",
+      "licenseLabel": "CC BY-SA 4.0"
+    }
+  ],
+  "Realme GT2": [
+    {
+      "file": "commons-131235648.jpg",
+      "view": "front",
+      "artist": "Maksdroider",
+      "source": "https://commons.wikimedia.org/wiki/File:Realme_GT2_front.jpg",
+      "license": "https://creativecommons.org/licenses/by-sa/4.0",
+      "licenseLabel": "CC BY-SA 4.0"
+    }
+  ],
+  "Redmi 10C": [
+    {
+      "file": "commons-127218337.jpg",
+      "view": "front",
+      "artist": "Maksdroider",
+      "source": "https://commons.wikimedia.org/wiki/File:Front_of_Redmi_10C.jpg",
+      "license": "https://creativecommons.org/licenses/by-sa/4.0",
+      "licenseLabel": "CC BY-SA 4.0"
+    }
+  ],
+  "Redmi 12": [
+    {
+      "file": "commons-139902054.jpg",
+      "view": "rear",
+      "artist": "Maksdroider",
+      "source": "https://commons.wikimedia.org/wiki/File:Redmi_12_back.jpg",
+      "license": "https://creativecommons.org/licenses/by-sa/4.0",
+      "licenseLabel": "CC BY-SA 4.0"
+    },
+    {
+      "file": "commons-139902053.jpg",
+      "view": "front",
+      "artist": "Maksdroider",
+      "source": "https://commons.wikimedia.org/wiki/File:Redmi_12_front.jpg",
+      "license": "https://creativecommons.org/licenses/by-sa/4.0",
+      "licenseLabel": "CC BY-SA 4.0"
+    }
+  ],
+  "Redmi 12C": [
+    {
+      "file": "commons-134635611.jpg",
+      "view": "front",
+      "artist": "Maksdroider",
+      "source": "https://commons.wikimedia.org/wiki/File:Redmi_12C_front.jpg",
+      "license": "https://creativecommons.org/licenses/by-sa/4.0",
+      "licenseLabel": "CC BY-SA 4.0"
+    },
+    {
+      "file": "commons-134635610.jpg",
+      "view": "rear",
+      "artist": "Maksdroider",
+      "source": "https://commons.wikimedia.org/wiki/File:Redmi_12C_back.jpg",
+      "license": "https://creativecommons.org/licenses/by-sa/4.0",
+      "licenseLabel": "CC BY-SA 4.0"
+    }
+  ],
+  "Redmi 13": [
+    {
+      "file": "commons-153649103.jpg",
+      "view": "rear",
+      "artist": "Wasiul Bahar",
+      "source": "https://commons.wikimedia.org/wiki/File:Redmi_13_Product_photography_05.jpg",
+      "license": "https://creativecommons.org/licenses/by-sa/4.0",
+      "licenseLabel": "CC BY-SA 4.0"
+    }
+  ],
+  "Redmi 14C": [
+    {
+      "file": "commons-161542717.jpg",
+      "view": "front",
+      "artist": "Maksdroider",
+      "source": "https://commons.wikimedia.org/wiki/File:Redmi_14C_front.jpg",
+      "license": "https://creativecommons.org/licenses/by-sa/4.0",
+      "licenseLabel": "CC BY-SA 4.0"
+    }
+  ],
+  "Vivo X Fold3": [
+    {
+      "file": "commons-154775408.jpg",
+      "view": "rear",
+      "artist": "メイド理世",
+      "source": "https://commons.wikimedia.org/wiki/File:Back_view_of_VIVO_X_Fold_3_(November_1,_2024).jpg",
+      "license": "https://creativecommons.org/licenses/by-sa/4.0",
+      "licenseLabel": "CC BY-SA 4.0"
+    }
+  ],
+  "Vivo Y15s": [
+    {
+      "file": "commons-195287147.jpg",
+      "view": "rear",
+      "artist": "MobilGalantsuper1999PS",
+      "source": "https://commons.wikimedia.org/wiki/File:Bagian_belakang_Vivo_Y15s.jpg",
+      "license": "https://creativecommons.org/licenses/by/4.0",
+      "licenseLabel": "CC BY 4.0"
+    }
+  ],
+  "Vivo Y21s": [
+    {
+      "file": "commons-197329796.jpg",
+      "view": "front",
+      "artist": "MobilGalantsuper1999PS",
+      "source": "https://commons.wikimedia.org/wiki/File:Vivo_Y21s_Bagian_Depan.jpg",
+      "license": "https://creativecommons.org/licenses/by/4.0",
+      "licenseLabel": "CC BY 4.0"
+    },
+    {
+      "file": "commons-197329794.jpg",
+      "view": "rear",
+      "artist": "MobilGalantsuper1999PS",
+      "source": "https://commons.wikimedia.org/wiki/File:Vivo_Y21s_Nyala_normal_bagian_belakang_01.jpg",
+      "license": "https://creativecommons.org/licenses/by/4.0",
+      "licenseLabel": "CC BY 4.0"
+    }
+  ],
+  "Redmi 6A": [
+    {
+      "file": "commons-89079096.jpg",
+      "view": "front",
+      "artist": "Nickispeaki",
+      "source": "https://commons.wikimedia.org/wiki/File:Xiaomi_Redmi_6A_%D0%91%D0%BB%D0%B0%D0%BA%D0%B8%D1%82%D0%BD%D0%B8%D0%B9_00001_09_%D0%BF%D1%80%D0%B0%D0%B2%D0%B8%D0%B9_%D0%B5%D0%BA%D1%80%D0%B0%D0%BD,_%D0%BF%D1%80%D0%BE%D0%B3%D1%80%D0%B0%D0%BC%D0%B8.jpg",
+      "license": "https://creativecommons.org/licenses/by-sa/4.0",
+      "licenseLabel": "CC BY-SA 4.0"
+    }
+  ],
+  "Redmi 8": [
+    {
+      "file": "commons-162876769.jpg",
+      "view": "front",
+      "artist": "Боечка",
+      "source": "https://commons.wikimedia.org/wiki/File:Redmi_8.jpg",
+      "license": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "licenseLabel": "CC0"
+    }
+  ],
+  "Redmi 9": [
+    {
+      "file": "commons-101606240.jpg",
+      "view": "rear",
+      "artist": "洛微",
+      "source": "https://commons.wikimedia.org/wiki/File:Back_of_Redmi_9_sample_in_China_20210307.jpg",
+      "license": "https://creativecommons.org/licenses/by-sa/4.0",
+      "licenseLabel": "CC BY-SA 4.0"
+    }
+  ],
+  "Redmi A1": [
+    {
+      "file": "commons-125709442.jpg",
+      "view": "rear",
+      "artist": "Maksdroider",
+      "source": "https://commons.wikimedia.org/wiki/File:Redmi_A1_back.jpg",
+      "license": "https://creativecommons.org/licenses/by-sa/4.0",
+      "licenseLabel": "CC BY-SA 4.0"
+    }
+  ],
+  "Redmi A1+": [
+    {
+      "file": "commons-184395044.jpg",
+      "view": "rear",
+      "artist": "JustKronos",
+      "source": "https://commons.wikimedia.org/wiki/File:%D0%A1%D0%BC%D0%B0%D1%80%D1%82%D1%84%D0%BE%D0%BD_Xiaomi_Redmi_A1%2B_%D0%B7%D0%B0%D0%B4%D0%BD%D1%8F%D1%8F_%D0%BA%D1%80%D1%8B%D1%88%D0%BA%D0%B0.jpg",
+      "license": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "licenseLabel": "CC0"
+    }
+  ],
+  "Redmi K30": [
+    {
+      "file": "commons-84924163.jpg",
+      "view": "front",
+      "artist": "蓝芷怡",
+      "source": "https://commons.wikimedia.org/wiki/File:Radmi_K30_%E6%AD%A3%E9%9D%A2%E7%85%A7.jpg",
+      "license": "https://creativecommons.org/licenses/by-sa/4.0",
+      "licenseLabel": "CC BY-SA 4.0"
+    }
+  ],
+  "Redmi K40": [
+    {
+      "file": "commons-100606985.jpg",
+      "view": "rear",
+      "artist": "洛微",
+      "source": "https://commons.wikimedia.org/wiki/File:The_back_of_Redmi_K40.jpg",
+      "license": "https://creativecommons.org/licenses/by-sa/4.0",
+      "licenseLabel": "CC BY-SA 4.0"
+    }
+  ],
+  "Redmi K40 Gaming": [
+    {
+      "file": "commons-106425823.jpg",
+      "view": "rear",
+      "artist": "30000lightyears",
+      "source": "https://commons.wikimedia.org/wiki/File:Redmi_K40_Game_white_back.jpg",
+      "license": "https://creativecommons.org/licenses/by-sa/4.0",
+      "licenseLabel": "CC BY-SA 4.0"
+    }
+  ],
+  "Redmi Note 9": [
+    {
+      "file": "commons-147154852.jpg",
+      "view": "front",
+      "artist": "Мункач Варош",
+      "source": "https://commons.wikimedia.org/wiki/File:Redmi_Note_9.jpg",
+      "license": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "licenseLabel": "CC0"
+    }
+  ],
+  "Tecno Camon 12": [
+    {
+      "file": "commons-86628325.jpg",
+      "view": "front",
+      "artist": "TECH REVIEWS",
+      "source": "https://commons.wikimedia.org/wiki/File:Camon_12_fingerprint.jpg",
+      "license": "https://creativecommons.org/licenses/by/3.0",
+      "licenseLabel": "CC BY 3.0"
+    }
+  ],
+  "Tecno Camon 12 Air": [
+    {
+      "file": "commons-86626055.jpg",
+      "view": "rear",
+      "artist": "TECHNICAL RAJU GURU",
+      "source": "https://commons.wikimedia.org/wiki/File:Camon_12_Air_back.jpg",
+      "license": "https://creativecommons.org/licenses/by/3.0",
+      "licenseLabel": "CC BY 3.0"
+    }
+  ],
+  "Vivo S18": [
+    {
+      "file": "commons-145578253.jpg",
+      "view": "front",
+      "artist": "メイド理世",
+      "source": "https://commons.wikimedia.org/wiki/File:VIVO_S18%EF%BC%882024%E5%B9%B42%E6%9C%8820%E6%97%A5%EF%BC%89.jpg",
+      "license": "https://creativecommons.org/licenses/by-sa/4.0",
+      "licenseLabel": "CC BY-SA 4.0"
+    }
+  ],
+  "Redmi K50": [
+    {
+      "file": "commons-117638975.jpg",
+      "view": "rear",
+      "artist": "洛微",
+      "source": "https://commons.wikimedia.org/wiki/File:The_back_of_Redmi_K50.jpg",
+      "license": "https://creativecommons.org/licenses/by-sa/4.0",
+      "licenseLabel": "CC BY-SA 4.0"
+    },
+    {
+      "file": "commons-116924798.jpg",
+      "view": "front",
+      "artist": "洛微",
+      "source": "https://commons.wikimedia.org/wiki/File:Redmi_K50.jpg",
+      "license": "https://creativecommons.org/licenses/by-sa/4.0",
+      "licenseLabel": "CC BY-SA 4.0"
+    }
+  ],
+  "Redmi K60": [
+    {
+      "file": "commons-130900937.jpg",
+      "view": "front",
+      "artist": "洛微",
+      "source": "https://commons.wikimedia.org/wiki/File:Redmi_K60_Screen.jpg",
+      "license": "https://creativecommons.org/licenses/by-sa/4.0",
+      "licenseLabel": "CC BY-SA 4.0"
+    },
+    {
+      "file": "commons-130900936.jpg",
+      "view": "rear",
+      "artist": "洛微",
+      "source": "https://commons.wikimedia.org/wiki/File:The_Back_of_Redmi_K60.jpg",
+      "license": "https://creativecommons.org/licenses/by-sa/4.0",
+      "licenseLabel": "CC BY-SA 4.0"
+    }
+  ],
+  "Redmi Note 8 Pro": [
+    {
+      "file": "commons-118647613.jpg",
+      "view": "rear",
+      "artist": "Maksdroider",
+      "source": "https://commons.wikimedia.org/wiki/File:Redmi_Note_8_Pro_back_(2).jpg",
+      "license": "https://creativecommons.org/licenses/by-sa/4.0",
+      "licenseLabel": "CC BY-SA 4.0"
+    }
+  ],
+  "Pixel 9a": [
+    {
+      "file": "commons-191958817.jpg",
+      "view": "rear",
+      "artist": "Maksdroider",
+      "source": "https://commons.wikimedia.org/wiki/File:Pixel_9a_back.jpg",
+      "license": "https://creativecommons.org/licenses/by/4.0",
+      "licenseLabel": "CC BY 4.0"
+    }
+  ],
+  "Redmi Note 10": [
+    {
+      "file": "commons-189489800.jpg",
+      "view": "rear",
+      "artist": "Pakawut kenta",
+      "source": "https://commons.wikimedia.org/wiki/File:Redmi_Note10_4G.jpg",
+      "license": "https://creativecommons.org/licenses/by-sa/4.0",
+      "licenseLabel": "CC BY-SA 4.0"
+    }
+  ],
+  "Redmi Note 11": [
+    {
+      "file": "commons-121346798.jpg",
+      "view": "front",
+      "artist": "Maksdroider",
+      "source": "https://commons.wikimedia.org/wiki/File:Redmi_Note_11_front.jpg",
+      "license": "https://creativecommons.org/licenses/by-sa/4.0",
+      "licenseLabel": "CC BY-SA 4.0"
+    }
+  ],
+  "Redmi Note 11 Pro": [
+    {
+      "file": "commons-147073198.jpg",
+      "view": "rear",
+      "artist": "KangTyngrwey",
+      "source": "https://commons.wikimedia.org/wiki/File:%E7%BA%A2%E7%B1%B3Note11Pro%E6%99%BA%E8%83%BD%E6%89%8B%E6%9C%BA1.jpg",
+      "license": "https://creativecommons.org/licenses/by/4.0",
+      "licenseLabel": "CC BY 4.0"
+    }
+  ],
+  "Redmi Note 11 Pro 5G": [
+    {
+      "file": "commons-127218342.jpg",
+      "view": "rear",
+      "artist": "Maksdroider",
+      "source": "https://commons.wikimedia.org/wiki/File:Back_of_Redmi_Note_11_Pro_5G.jpg",
+      "license": "https://creativecommons.org/licenses/by-sa/4.0",
+      "licenseLabel": "CC BY-SA 4.0"
+    },
+    {
+      "file": "commons-127218341.jpg",
+      "view": "front",
+      "artist": "Maksdroider",
+      "source": "https://commons.wikimedia.org/wiki/File:Front_of_Redmi_Note_11_Pro_5G.jpg",
+      "license": "https://creativecommons.org/licenses/by-sa/4.0",
+      "licenseLabel": "CC BY-SA 4.0"
+    }
+  ],
+  "Redmi Note 12": [
+    {
+      "file": "commons-133498315.jpg",
+      "view": "front",
+      "artist": "Maksdroider",
+      "source": "https://commons.wikimedia.org/wiki/File:Redmi_Note_12_front.jpg",
+      "license": "https://creativecommons.org/licenses/by-sa/4.0",
+      "licenseLabel": "CC BY-SA 4.0"
+    }
+  ],
+  "Redmi Note 14 5G": [
+    {
+      "file": "commons-153234437.jpg",
+      "view": "front",
+      "artist": "Kcx36",
+      "source": "https://commons.wikimedia.org/wiki/File:Redmi_Note_14_-_2024-09-27_02.jpg",
+      "license": "https://creativecommons.org/licenses/by-sa/4.0",
+      "licenseLabel": "CC BY-SA 4.0"
+    }
+  ],
+  "Redmi Note 14 Pro 5G": [
+    {
+      "file": "commons-154775415.jpg",
+      "view": "front",
+      "artist": "メイド理世",
+      "source": "https://commons.wikimedia.org/wiki/File:Redmi_Note_14_Pro_(November_1,_2024).jpg",
+      "license": "https://creativecommons.org/licenses/by-sa/4.0",
+      "licenseLabel": "CC BY-SA 4.0"
+    }
+  ],
+  "Redmi Note 4": [
+    {
+      "file": "commons-181039502.jpg",
+      "view": "front",
+      "artist": "Oppoa7menolakpunah",
+      "source": "https://commons.wikimedia.org/wiki/File:Bagian_layar_redmi_note_4_gold.jpg",
+      "license": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "licenseLabel": "CC0"
+    }
+  ],
+  "Redmi Note 7": [
+    {
+      "file": "commons-78901869.jpg",
+      "view": "front",
+      "artist": "Nickispeaki",
+      "source": "https://commons.wikimedia.org/wiki/File:Xiaomi_Redmi_Note_7_4_GB.jpg",
+      "license": "https://creativecommons.org/licenses/by-sa/4.0",
+      "licenseLabel": "CC BY-SA 4.0"
+    }
+  ],
+  "Redmi Note 8": [
+    {
+      "file": "commons-90955394.jpg",
+      "view": "rear",
+      "artist": "Юный рыбак",
+      "source": "https://commons.wikimedia.org/wiki/File:Redmi_Note_8.jpg",
+      "license": "https://creativecommons.org/licenses/by-sa/4.0",
+      "licenseLabel": "CC BY-SA 4.0"
+    },
+    {
+      "file": "commons-90955393.jpg",
+      "view": "front",
+      "artist": "Юный рыбак",
+      "source": "https://commons.wikimedia.org/wiki/File:Redmi_Note_8_front.jpg",
+      "license": "https://creativecommons.org/licenses/by-sa/4.0",
+      "licenseLabel": "CC BY-SA 4.0"
+    }
+  ],
+  "Pixel 9": [
+    {
+      "file": "commons-151499637.jpg",
+      "view": "rear",
+      "artist": "Miyako Fujimiya",
+      "source": "https://commons.wikimedia.org/wiki/File:Pixel_9.jpg",
+      "license": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "licenseLabel": "CC0"
     }
   ]
 }

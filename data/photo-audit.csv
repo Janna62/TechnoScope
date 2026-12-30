@@ -1,0 +1,236 @@
+model,category,files,screened_rasters,catalog_views,exterior
+iPhone 15,https://commons.wikimedia.org/wiki/Category:IPhone_15,66,63,both,photo
+iPhone 15 Plus,https://commons.wikimedia.org/wiki/Category:IPhone_15_Plus,43,41,both,photo
+iPhone 15 Pro,https://commons.wikimedia.org/wiki/Category:IPhone_15_Pro,60,58,both,photo
+iPhone 15 Pro Max,https://commons.wikimedia.org/wiki/Category:IPhone_15_Pro_Max,55,53,both,photo
+iPhone 16,https://commons.wikimedia.org/wiki/Category:IPhone_16,40,37,front+rear,photo
+iPhone 16 Plus,https://commons.wikimedia.org/wiki/Category:IPhone_16_Plus,14,12,rear,educational
+iPhone 16 Pro,https://commons.wikimedia.org/wiki/Category:IPhone_16_Pro,26,24,front+rear,photo
+iPhone 16 Pro Max,https://commons.wikimedia.org/wiki/Category:IPhone_16_Pro_Max,13,11,front+rear,photo
+Pixel 8,https://commons.wikimedia.org/wiki/Category:Google_Pixel_8,16,10,front+rear,photo
+Pixel 8 Pro,https://commons.wikimedia.org/wiki/Category:Google_Pixel_8_Pro,16,11,rear,educational
+Galaxy S23,https://commons.wikimedia.org/wiki/Category:Samsung_Galaxy_S23,19,18,rear,educational
+Galaxy S23+,https://commons.wikimedia.org/wiki/Category:Samsung_Galaxy_S23%2B,12,10,rear,educational
+Galaxy S23 Ultra,https://commons.wikimedia.org/wiki/Category:Samsung_Galaxy_S23_Ultra,24,22,front+rear,photo
+Honor 100,https://commons.wikimedia.org/wiki/Category:Honor_100,2,2,none,educational
+Honor 100 Pro,https://commons.wikimedia.org/wiki/Category:Honor_100_Pro,1,1,none,educational
+Honor 300,https://commons.wikimedia.org/wiki/Category:Honor_300,5,5,rear,educational
+Honor 300 Pro,https://commons.wikimedia.org/wiki/Category:Honor_300_Pro,4,4,rear,educational
+Honor 300 Ultra,https://commons.wikimedia.org/wiki/Category:Honor_300_Ultra,4,4,rear,educational
+Honor 90,https://commons.wikimedia.org/wiki/Category:Honor_90,4,4,front,educational
+Honor GT,https://commons.wikimedia.org/wiki/Category:Honor_GT,4,4,rear,educational
+Honor Magic,https://commons.wikimedia.org/wiki/Category:Honor_Magic,2,1,none,educational
+Honor Magic V3,https://commons.wikimedia.org/wiki/Category:Honor_Magic_V3,3,3,none,educational
+Honor Magic Vs3,https://commons.wikimedia.org/wiki/Category:Honor_Magic_Vs3,3,3,rear,educational
+Honor Magic3 Pro,https://commons.wikimedia.org/wiki/Category:Honor_Magic3_Pro,2,2,rear,educational
+Honor Magic7,https://commons.wikimedia.org/wiki/Category:Honor_Magic7,3,3,front,educational
+Honor Magic7 Pro,https://commons.wikimedia.org/wiki/Category:Honor_Magic7_Pro,2,2,front,educational
+Honor Play 20,https://commons.wikimedia.org/wiki/Category:Honor_Play_20,3,3,none,educational
+Honor Play 40,https://commons.wikimedia.org/wiki/Category:Honor_Play_40,1,1,rear,educational
+Honor Play 40 Plus,https://commons.wikimedia.org/wiki/Category:Honor_Play_40_Plus,1,1,rear,educational
+Honor Play 50 Plus,https://commons.wikimedia.org/wiki/Category:Honor_Play_50_Plus,1,1,front,educational
+Honor Play 60 Plus,https://commons.wikimedia.org/wiki/Category:Honor_Play_60_Plus,2,2,rear,educational
+Honor V40 Lite,https://commons.wikimedia.org/wiki/Category:Honor_V40_Lite,2,2,rear,educational
+Honor X40,https://commons.wikimedia.org/wiki/Category:Honor_X40,1,1,rear,educational
+Honor X50,https://commons.wikimedia.org/wiki/Category:Honor_X50,1,1,front,educational
+Honor X50i,https://commons.wikimedia.org/wiki/Category:Honor_X50i,1,1,front,educational
+Honor X50i+,https://commons.wikimedia.org/wiki/Category:Honor_X50i%2B,1,1,front,educational
+Honor X60,https://commons.wikimedia.org/wiki/Category:Honor_X60,2,2,rear,educational
+Honor X60 Pro,https://commons.wikimedia.org/wiki/Category:Honor_X60_Pro,2,2,rear,educational
+Honor X60i,https://commons.wikimedia.org/wiki/Category:Honor_X60i,7,7,rear,educational
+Honor X9,https://commons.wikimedia.org/wiki/Category:Honor_X9,1,1,none,educational
+Honor X9b,https://commons.wikimedia.org/wiki/Category:Honor_X9b,2,2,rear,educational
+Huawei Ascend Mate,https://commons.wikimedia.org/wiki/Category:Huawei_Ascend_Mate,2,2,none,educational
+Huawei Ascend P6,https://commons.wikimedia.org/wiki/Category:Huawei_Ascend_P6,6,6,front,educational
+Huawei Ascend P7,https://commons.wikimedia.org/wiki/Category:Huawei_Ascend_P7,9,9,front,educational
+Huawei Enjoy 60X,https://commons.wikimedia.org/wiki/Category:Huawei_Enjoy_60X,5,5,none,educational
+Huawei Enjoy 70,https://commons.wikimedia.org/wiki/Category:Huawei_Enjoy_70,3,3,none,educational
+Huawei Enjoy 70X,https://commons.wikimedia.org/wiki/Category:Huawei_Enjoy_70X,3,3,none,educational
+Huawei Mate 10,https://commons.wikimedia.org/wiki/Category:Huawei_Mate_10,4,3,front,educational
+Huawei Mate 10 Lite,https://commons.wikimedia.org/wiki/Category:Huawei_Mate_10_Lite,8,8,rear,educational
+Huawei Mate 20 Pro,https://commons.wikimedia.org/wiki/Category:Huawei_Mate_20_Pro,3,3,rear,educational
+Huawei Mate 30,https://commons.wikimedia.org/wiki/Category:Huawei_Mate_30,2,2,rear,educational
+Huawei Mate 30 Pro,https://commons.wikimedia.org/wiki/Category:Huawei_Mate_30_Pro,6,6,rear,educational
+Huawei Mate 40,https://commons.wikimedia.org/wiki/Category:Huawei_Mate_40,2,2,rear,educational
+Huawei Mate 40 Pro,https://commons.wikimedia.org/wiki/Category:Huawei_Mate_40_Pro,5,5,rear,educational
+Huawei Mate 50,https://commons.wikimedia.org/wiki/Category:Huawei_Mate_50,1,1,none,educational
+Huawei Mate 50 Pro,https://commons.wikimedia.org/wiki/Category:Huawei_Mate_50_Pro,3,3,rear,educational
+Huawei Mate 60,https://commons.wikimedia.org/wiki/Category:Huawei_Mate_60,18,18,front+rear,photo
+Huawei Mate 60 Pro,https://commons.wikimedia.org/wiki/Category:Huawei_Mate_60_Pro,18,18,rear,educational
+Huawei Mate 60 Pro+,https://commons.wikimedia.org/wiki/Category:Huawei_Mate_60_Pro%2B,10,10,rear,educational
+Huawei Mate 70,https://commons.wikimedia.org/wiki/Category:Huawei_Mate_70,8,8,none,educational
+Huawei Mate 70 Pro,https://commons.wikimedia.org/wiki/Category:Huawei_Mate_70_Pro,10,10,none,educational
+Huawei Mate 70 Pro+,https://commons.wikimedia.org/wiki/Category:Huawei_Mate_70_Pro%2B,12,12,front+rear,photo
+Huawei Mate 9,https://commons.wikimedia.org/wiki/Category:Huawei_Mate_9,1,1,none,educational
+Huawei Mate X3,https://commons.wikimedia.org/wiki/Category:Huawei_Mate_X3,1,1,none,educational
+Huawei Mate X5,https://commons.wikimedia.org/wiki/Category:Huawei_Mate_X5,12,12,rear,educational
+Huawei Mate X6,https://commons.wikimedia.org/wiki/Category:Huawei_Mate_X6,11,11,rear,educational
+Huawei P10,https://commons.wikimedia.org/wiki/Category:Huawei_P10,5,5,front,educational
+Huawei P20,https://commons.wikimedia.org/wiki/Category:Huawei_P20,5,5,none,educational
+Huawei P20 Pro,https://commons.wikimedia.org/wiki/Category:Huawei_P20_Pro,5,5,rear,educational
+Huawei P30,https://commons.wikimedia.org/wiki/Category:Huawei_P30,4,4,rear,educational
+Huawei P30 Pro,https://commons.wikimedia.org/wiki/Category:Huawei_P30_Pro,12,12,rear,educational
+Huawei P30 lite,https://commons.wikimedia.org/wiki/Category:Huawei_P30_lite,3,3,front+rear,photo
+Huawei P40,https://commons.wikimedia.org/wiki/Category:Huawei_P40,3,3,none,educational
+Huawei P50,https://commons.wikimedia.org/wiki/Category:Huawei_P50,3,3,none,educational
+Huawei P60,https://commons.wikimedia.org/wiki/Category:Huawei_P60,3,3,none,educational
+Huawei P60 Pro,https://commons.wikimedia.org/wiki/Category:Huawei_P60_Pro,6,6,none,educational
+Huawei P8,https://commons.wikimedia.org/wiki/Category:Huawei_P8,20,20,front+rear,photo
+Huawei P9,https://commons.wikimedia.org/wiki/Category:Huawei_P9,4,4,rear,educational
+Huawei Pura 70,https://commons.wikimedia.org/wiki/Category:Huawei_Pura_70,10,10,rear,educational
+Huawei Pura 70 Pro,https://commons.wikimedia.org/wiki/Category:Huawei_Pura_70_Pro,6,6,rear,educational
+Huawei Pura 70 Ultra,https://commons.wikimedia.org/wiki/Category:Huawei_Pura_70_Ultra,18,17,rear,educational
+Huawei Pura X,https://commons.wikimedia.org/wiki/Category:Huawei_Pura_X,5,5,front,educational
+Huawei Y6,https://commons.wikimedia.org/wiki/Category:Huawei_Y6,2,2,none,educational
+Huawei Y7 Prime,https://commons.wikimedia.org/wiki/Category:Huawei_Y7_Prime,2,2,none,educational
+Meizu 18,https://commons.wikimedia.org/wiki/Category:Meizu_18,2,2,none,educational
+Meizu 20,https://commons.wikimedia.org/wiki/Category:Meizu_20,3,3,none,educational
+Meizu 21,https://commons.wikimedia.org/wiki/Category:Meizu_21,1,1,none,educational
+Meizu M2 Note,https://commons.wikimedia.org/wiki/Category:Meizu_M2_Note,1,1,none,educational
+Meizu M3 Max,https://commons.wikimedia.org/wiki/Category:Meizu_M3_Max,1,1,none,educational
+Meizu M3 Note,https://commons.wikimedia.org/wiki/Category:Meizu_M3_Note,1,1,none,educational
+Meizu MX3,https://commons.wikimedia.org/wiki/Category:Meizu_MX3,2,2,none,educational
+Meizu MX4,https://commons.wikimedia.org/wiki/Category:Meizu_MX4,2,2,none,educational
+Meizu Note 8,https://commons.wikimedia.org/wiki/Category:Meizu_Note_8,2,2,none,educational
+Meizu PRO 5,https://commons.wikimedia.org/wiki/Category:Meizu_PRO_5,1,1,none,educational
+Nothing CMF Phone 1,https://commons.wikimedia.org/wiki/Category:Nothing_CMF_Phone_1,8,8,rear,educational
+OPPO A2,https://commons.wikimedia.org/wiki/Category:OPPO_A2,1,1,none,educational
+OPPO Find N2,https://commons.wikimedia.org/wiki/Category:OPPO_Find_N2,1,1,front,educational
+OPPO Find N3,https://commons.wikimedia.org/wiki/Category:OPPO_Find_N3,1,1,none,educational
+OPPO Find N3 Flip,https://commons.wikimedia.org/wiki/Category:OPPO_Find_N3_Flip,1,1,none,educational
+OnePlus 13,https://commons.wikimedia.org/wiki/Category:OnePlus_13,2,2,rear,educational
+OnePlus 13R,https://commons.wikimedia.org/wiki/Category:OnePlus_13R,2,2,rear,educational
+OnePlus 2,https://commons.wikimedia.org/wiki/Category:OnePlus_2,6,6,none,educational
+OnePlus 3,https://commons.wikimedia.org/wiki/Category:OnePlus_3,39,39,front+rear,photo
+OnePlus 3T,https://commons.wikimedia.org/wiki/Category:OnePlus_3T,9,8,front,educational
+OnePlus 5,https://commons.wikimedia.org/wiki/Category:OnePlus_5,9,9,none,educational
+OnePlus 5T,https://commons.wikimedia.org/wiki/Category:OnePlus_5T,4,4,front+rear,photo
+OnePlus 6,https://commons.wikimedia.org/wiki/Category:OnePlus_6,2,2,front,educational
+OnePlus 6T,https://commons.wikimedia.org/wiki/Category:OnePlus_6T,4,4,front+rear,photo
+OnePlus 7,https://commons.wikimedia.org/wiki/Category:OnePlus_7,2,2,front,educational
+OnePlus 7 Pro,https://commons.wikimedia.org/wiki/Category:OnePlus_7_Pro,7,7,front+rear,photo
+OnePlus 7T Pro,https://commons.wikimedia.org/wiki/Category:OnePlus_7T_Pro,1,1,none,educational
+OnePlus 8 Pro,https://commons.wikimedia.org/wiki/Category:OnePlus_8_Pro,1,1,front,educational
+OnePlus 8T,https://commons.wikimedia.org/wiki/Category:OnePlus_8T,2,2,front,educational
+OnePlus 9 Pro,https://commons.wikimedia.org/wiki/Category:OnePlus_9_Pro,4,2,rear,educational
+OnePlus Ace 3,https://commons.wikimedia.org/wiki/Category:OnePlus_Ace_3,2,2,front+rear,photo
+OnePlus Ace 5,https://commons.wikimedia.org/wiki/Category:OnePlus_Ace_5,2,2,rear,educational
+OnePlus Nord,https://commons.wikimedia.org/wiki/Category:OnePlus_Nord,4,4,front+rear,photo
+OnePlus One,https://commons.wikimedia.org/wiki/Category:OnePlus_One,23,23,rear,educational
+OnePlus Open,https://commons.wikimedia.org/wiki/Category:OnePlus_Open,3,3,rear,educational
+OnePlus X,https://commons.wikimedia.org/wiki/Category:OnePlus_X,1,1,front,educational
+POCO F3,https://commons.wikimedia.org/wiki/Category:POCO_F3,13,13,none,educational
+POCO F4,https://commons.wikimedia.org/wiki/Category:POCO_F4,2,2,none,educational
+POCO M4 Pro,https://commons.wikimedia.org/wiki/Category:POCO_M4_Pro,3,3,none,educational
+POCO M4 Pro 5G,https://commons.wikimedia.org/wiki/Category:POCO_M4_Pro_5G,6,6,none,educational
+POCO M5,https://commons.wikimedia.org/wiki/Category:POCO_M5,4,4,front+rear,photo
+POCO X3 GT,https://commons.wikimedia.org/wiki/Category:POCO_X3_GT,9,9,none,educational
+POCO X3 Pro,https://commons.wikimedia.org/wiki/Category:POCO_X3_Pro,8,8,rear,educational
+POCO X4 Pro 5G,https://commons.wikimedia.org/wiki/Category:POCO_X4_Pro_5G,2,2,none,educational
+Realme 6,https://commons.wikimedia.org/wiki/Category:Realme_6,1,1,front,educational
+Realme 7,https://commons.wikimedia.org/wiki/Category:Realme_7,5,4,rear,educational
+Realme 9,https://commons.wikimedia.org/wiki/Category:Realme_9,2,2,front+rear,photo
+Realme C11,https://commons.wikimedia.org/wiki/Category:Realme_C11,2,2,none,educational
+Realme C21Y,https://commons.wikimedia.org/wiki/Category:Realme_C21Y,2,2,none,educational
+Realme C3,https://commons.wikimedia.org/wiki/Category:Realme_C3,2,0,none,educational
+Realme C33,https://commons.wikimedia.org/wiki/Category:Realme_C33,1,1,rear,educational
+Realme C35,https://commons.wikimedia.org/wiki/Category:Realme_C35,2,2,front+rear,photo
+Realme GT2,https://commons.wikimedia.org/wiki/Category:Realme_GT2,2,2,front,educational
+Redmi 10,https://commons.wikimedia.org/wiki/Category:Redmi_10,9,8,none,educational
+Redmi 10 5G,https://commons.wikimedia.org/wiki/Category:Redmi_10_5G,2,2,none,educational
+Redmi 10A,https://commons.wikimedia.org/wiki/Category:Redmi_10A,2,1,none,educational
+Redmi 10C,https://commons.wikimedia.org/wiki/Category:Redmi_10C,10,7,front,educational
+Redmi 12,https://commons.wikimedia.org/wiki/Category:Redmi_12,2,2,front+rear,photo
+Redmi 12C,https://commons.wikimedia.org/wiki/Category:Redmi_12C,6,6,front+rear,photo
+Redmi 13,https://commons.wikimedia.org/wiki/Category:Redmi_13,13,13,rear,educational
+Redmi 14C,https://commons.wikimedia.org/wiki/Category:Redmi_14C,2,2,front,educational
+Redmi 6A,https://commons.wikimedia.org/wiki/Category:Redmi_6A,53,53,front,educational
+Redmi 8,https://commons.wikimedia.org/wiki/Category:Redmi_8,3,3,front,educational
+Redmi 9,https://commons.wikimedia.org/wiki/Category:Redmi_9,1,1,rear,educational
+Redmi 9A,https://commons.wikimedia.org/wiki/Category:Redmi_9A,9,9,none,educational
+Redmi 9C,https://commons.wikimedia.org/wiki/Category:Redmi_9C,1,1,none,educational
+Redmi A1,https://commons.wikimedia.org/wiki/Category:Redmi_A1,4,3,rear,educational
+Redmi A1+,https://commons.wikimedia.org/wiki/Category:Redmi_A1%2B,4,4,rear,educational
+Redmi K30,https://commons.wikimedia.org/wiki/Category:Redmi_K30,2,2,front,educational
+Redmi K40,https://commons.wikimedia.org/wiki/Category:Redmi_K40,2,2,rear,educational
+Redmi K40 Gaming,https://commons.wikimedia.org/wiki/Category:Redmi_K40_Gaming,2,2,rear,educational
+Redmi K50,https://commons.wikimedia.org/wiki/Category:Redmi_K50,3,3,front+rear,photo
+Redmi K60,https://commons.wikimedia.org/wiki/Category:Redmi_K60,4,4,front+rear,photo
+Redmi K70,https://commons.wikimedia.org/wiki/Category:Redmi_K70,3,3,none,educational
+Redmi Note 10,https://commons.wikimedia.org/wiki/Category:Redmi_Note_10,14,14,rear,educational
+Redmi Note 10 5G,https://commons.wikimedia.org/wiki/Category:Redmi_Note_10_5G,15,15,none,educational
+Redmi Note 11,https://commons.wikimedia.org/wiki/Category:Redmi_Note_11,22,21,front,educational
+Redmi Note 11 Pro,https://commons.wikimedia.org/wiki/Category:Redmi_Note_11_Pro,4,4,rear,educational
+Redmi Note 11 Pro 5G,https://commons.wikimedia.org/wiki/Category:Redmi_Note_11_Pro_5G,2,2,front+rear,photo
+Redmi Note 12,https://commons.wikimedia.org/wiki/Category:Redmi_Note_12,6,5,front,educational
+Redmi Note 12S,https://commons.wikimedia.org/wiki/Category:Redmi_Note_12S,2,2,none,educational
+Redmi Note 13,https://commons.wikimedia.org/wiki/Category:Redmi_Note_13,5,5,none,educational
+Redmi Note 13 Pro+,https://commons.wikimedia.org/wiki/Category:Redmi_Note_13_Pro%2B,4,4,none,educational
+Redmi Note 14 5G,https://commons.wikimedia.org/wiki/Category:Redmi_Note_14_5G,2,2,front,educational
+Redmi Note 14 Pro 5G,https://commons.wikimedia.org/wiki/Category:Redmi_Note_14_Pro_5G,4,4,front,educational
+Redmi Note 4,https://commons.wikimedia.org/wiki/Category:Redmi_Note_4,1,1,front,educational
+Redmi Note 7,https://commons.wikimedia.org/wiki/Category:Redmi_Note_7,13,12,front,educational
+Redmi Note 8,https://commons.wikimedia.org/wiki/Category:Redmi_Note_8,10,10,front+rear,photo
+Redmi Note 8 Pro,https://commons.wikimedia.org/wiki/Category:Redmi_Note_8_Pro,9,9,rear,educational
+Redmi Note 9,https://commons.wikimedia.org/wiki/Category:Redmi_Note_9,15,15,front,educational
+Redmi Turbo 3,https://commons.wikimedia.org/wiki/Category:Redmi_Turbo_3,6,6,none,educational
+Tecno Camon 12,https://commons.wikimedia.org/wiki/Category:Tecno_Camon_12,2,2,front,educational
+Tecno Camon 12 Air,https://commons.wikimedia.org/wiki/Category:Tecno_Camon_12_Air,5,5,rear,educational
+Vivo S1 Pro,https://commons.wikimedia.org/wiki/Category:Vivo_S1_Pro,2,2,none,educational
+Vivo S18,https://commons.wikimedia.org/wiki/Category:Vivo_S18,4,4,front,educational
+Vivo X Flip,https://commons.wikimedia.org/wiki/Category:Vivo_X_Flip,3,3,none,educational
+Vivo X Fold3,https://commons.wikimedia.org/wiki/Category:Vivo_X_Fold3,5,5,rear,educational
+Vivo X100,https://commons.wikimedia.org/wiki/Category:Vivo_X100,5,5,none,educational
+Vivo Y100,https://commons.wikimedia.org/wiki/Category:Vivo_Y100,1,1,none,educational
+Vivo Y12s,https://commons.wikimedia.org/wiki/Category:Vivo_Y12s,2,2,none,educational
+Vivo Y15s,https://commons.wikimedia.org/wiki/Category:Vivo_Y15s,4,4,rear,educational
+Vivo Y21s,https://commons.wikimedia.org/wiki/Category:Vivo_Y21s,2,2,front+rear,photo
+Vivo Y35 (2015),https://commons.wikimedia.org/wiki/Category:Vivo_Y35_%282015%29,2,2,none,educational
+Vivo Y76 5G,https://commons.wikimedia.org/wiki/Category:Vivo_Y76_5G,1,1,none,educational
+Xiaomi 11 Lite 5G NE,https://commons.wikimedia.org/wiki/Category:Xiaomi_11_Lite_5G_NE,44,44,none,educational
+Xiaomi 11T,https://commons.wikimedia.org/wiki/Category:Xiaomi_11T,16,16,none,educational
+Xiaomi 11T Pro,https://commons.wikimedia.org/wiki/Category:Xiaomi_11T_Pro,1,1,none,educational
+Xiaomi 12,https://commons.wikimedia.org/wiki/Category:Xiaomi_12,9,8,front+rear,photo
+Xiaomi 12 Lite,https://commons.wikimedia.org/wiki/Category:Xiaomi_12_Lite,2,2,rear,educational
+Xiaomi 12X,https://commons.wikimedia.org/wiki/Category:Xiaomi_12X,5,5,front,educational
+Xiaomi 13,https://commons.wikimedia.org/wiki/Category:Xiaomi_13,6,6,front,educational
+Xiaomi 13 Lite,https://commons.wikimedia.org/wiki/Category:Xiaomi_13_Lite,2,2,rear,educational
+Xiaomi 13 Pro,https://commons.wikimedia.org/wiki/Category:Xiaomi_13_Pro,2,2,none,educational
+Xiaomi 13 Ultra,https://commons.wikimedia.org/wiki/Category:Xiaomi_13_Ultra,2,2,none,educational
+Xiaomi 13T,https://commons.wikimedia.org/wiki/Category:Xiaomi_13T,4,4,none,educational
+Xiaomi 13T Pro,https://commons.wikimedia.org/wiki/Category:Xiaomi_13T_Pro,4,4,none,educational
+Xiaomi 14,https://commons.wikimedia.org/wiki/Category:Xiaomi_14,3,3,front+rear,photo
+Xiaomi 14 Pro,https://commons.wikimedia.org/wiki/Category:Xiaomi_14_Pro,2,2,front,educational
+Xiaomi 14 Ultra,https://commons.wikimedia.org/wiki/Category:Xiaomi_14_Ultra,5,5,none,educational
+Xiaomi 14T Pro,https://commons.wikimedia.org/wiki/Category:Xiaomi_14T_Pro,111,111,front+rear,photo
+Xiaomi 15,https://commons.wikimedia.org/wiki/Category:Xiaomi_15,5,3,front,educational
+Xiaomi 15 Pro,https://commons.wikimedia.org/wiki/Category:Xiaomi_15_Pro,6,6,front,educational
+Xiaomi 15 Ultra,https://commons.wikimedia.org/wiki/Category:Xiaomi_15_Ultra,4,4,rear,educational
+Xiaomi Civi,https://commons.wikimedia.org/wiki/Category:Xiaomi_Civi,2,2,rear,educational
+Xiaomi Civi 4 Pro,https://commons.wikimedia.org/wiki/Category:Xiaomi_Civi_4_Pro,2,2,rear,educational
+Xiaomi Mi 10 Ultra,https://commons.wikimedia.org/wiki/Category:Xiaomi_Mi_10_Ultra,2,2,rear,educational
+Xiaomi Mi 10S,https://commons.wikimedia.org/wiki/Category:Xiaomi_Mi_10S,3,3,rear,educational
+Xiaomi Mi 11,https://commons.wikimedia.org/wiki/Category:Xiaomi_Mi_11,8,8,none,educational
+Xiaomi Mi 11 Lite,https://commons.wikimedia.org/wiki/Category:Xiaomi_Mi_11_Lite,19,19,front,educational
+Xiaomi Mi 11 Pro,https://commons.wikimedia.org/wiki/Category:Xiaomi_Mi_11_Pro,3,3,front+rear,photo
+Xiaomi Mi 11 Ultra,https://commons.wikimedia.org/wiki/Category:Xiaomi_Mi_11_Ultra,6,6,front+rear,photo
+Xiaomi Mi 4,https://commons.wikimedia.org/wiki/Category:Xiaomi_Mi_4,2,2,front,educational
+Xiaomi Mi 4i,https://commons.wikimedia.org/wiki/Category:Xiaomi_Mi_4i,3,3,front,educational
+Xiaomi Mi 5,https://commons.wikimedia.org/wiki/Category:Xiaomi_Mi_5,9,9,both,photo
+Xiaomi Mi 6,https://commons.wikimedia.org/wiki/Category:Xiaomi_Mi_6,4,4,front,educational
+Xiaomi Mi 8 Pro,https://commons.wikimedia.org/wiki/Category:Xiaomi_Mi_8_Pro,6,5,front+rear,photo
+Xiaomi Mi 9,https://commons.wikimedia.org/wiki/Category:Xiaomi_Mi_9,5,5,front+rear,photo
+Xiaomi Mi 9 SE,https://commons.wikimedia.org/wiki/Category:Xiaomi_Mi_9_SE,2,2,rear,educational
+Xiaomi Mi A3,https://commons.wikimedia.org/wiki/Category:Xiaomi_Mi_A3,4,4,both,photo
+Xiaomi Mi Note 2,https://commons.wikimedia.org/wiki/Category:Xiaomi_Mi_Note_2,8,6,rear,educational
+Xiaomi Pocophone F1,https://commons.wikimedia.org/wiki/Category:Xiaomi_Pocophone_F1,5,5,front+rear,photo
+ZTE Axon 10 Pro,https://commons.wikimedia.org/wiki/Category:ZTE_Axon_10_Pro,3,3,front,educational
+ZTE Axon M,https://commons.wikimedia.org/wiki/Category:ZTE_Axon_M,3,3,none,educational
+Pixel 10 Pro,https://commons.wikimedia.org/wiki/Category:Google_Pixel_10_Pro,11,3,front+rear,photo
+Pixel 9 Pro,https://commons.wikimedia.org/wiki/Category:Google_Pixel_9_Pro,16,9,none,educational
+Pixel 10,https://commons.wikimedia.org/wiki/Category:Google_Pixel_10,9,1,none,educational
+Pixel 9 Pro XL,https://commons.wikimedia.org/wiki/Category:Google_Pixel_9_Pro_XL,20,12,rear,educational
+Pixel 10 Pro XL,https://commons.wikimedia.org/wiki/Category:Google_Pixel_10_Pro_XL,8,0,none,educational
+Pixel 10a,https://commons.wikimedia.org/wiki/Category:Google_Pixel_10a,9,1,none,educational
+Pixel 9a,https://commons.wikimedia.org/wiki/Category:Google_Pixel_9a,6,1,rear,educational
+Pixel 9,https://commons.wikimedia.org/wiki/Category:Google_Pixel_9,23,15,rear,educational

@@ -73,7 +73,7 @@ function makeHandset(){
       if(!m.material)continue;
       const copy=m.clone();
       copy.material=m.material.clone();
-      if(m.material.userData.glassLimit){
+      if(m.userData.photo){
         copy.material.onBeforeCompile=m.material.onBeforeCompile;
         copy.material.customProgramCacheKey=m.material.customProgramCacheKey;
       }
@@ -130,7 +130,7 @@ $('realPhoto').onclick=()=>{
     const full=link(file,'');
     full.title='Увеличить фото';
     full.append(image);
-    const license=entry.license.includes('/by-sa/')?'CC BY-SA 4.0':'CC BY 4.0';
+    const license=entry.licenseLabel || (entry.license.includes('/by-sa/')?'CC BY-SA 4.0':'CC BY 4.0');
     caption.append(captions[entry.view]+' · ',link(entry.source,entry.artist),' · ',link(entry.license,license));
     figure.append(full,caption);
     gallery.append(figure);
