@@ -424,12 +424,12 @@ function renderLab() {
     a.traverse((m) => {
       let q = m.material;
       if (!q) return;
-      if(i===11 && q.map) m.visible=solo || t<.7;
+      if(i===11 && q.map && !m.userData.photo) m.visible=solo || t<.7;
       let translucent =
         !solo &&
-        ((lab.xray && [0, 1, 11].includes(i)) || (i === 11 && t > 0.7));
+        ((lab.xray && [0, 1, 11].includes(i)) || (i === 11 && t > 0.7 && (!isPro() || m.userData.photo)));
       let opacity = translucent ? (lab.xray ? 0.14 : 0.4) : 1;
-      if (!q.map) {
+      if (!q.map || m.userData.photo) {
         q.opacity = opacity;
         q.transparent = translucent;
         q.depthWrite = !translucent;
@@ -484,7 +484,7 @@ function labInit() {
   $("paint").oninput = (e) => {
     if (solo) $("solo").click();
     if (!paired) mode(0);
-    finish.material.color.set(e.target.value);
+    if(isPro()) return;
     groups[11].children[0].material.color.set(e.target.value);
     reset();
   };

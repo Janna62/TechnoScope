@@ -301,7 +301,7 @@ function assembly() {
 
 initLab();
 const query = new URLSearchParams(location.search);
-const startPhone = phones.find(a=>a.n===query.get("phone")) || phones.find(a=>a.n==="RedMagic 10 Pro");
+const startPhone = phones.find(a=>a.n===query.get("phone")) || phones.find(a=>a.n==="iPhone 15 Pro");
 load(startPhone.id);
 const second = phones.find(a=>a.n===query.get("vs"));
 if(second && second!==startPhone) compareWith(second.id);

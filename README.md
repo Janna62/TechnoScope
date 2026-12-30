@@ -16,11 +16,13 @@
 
 ## Try a three-minute experiment
 
-1. Open **RedMagic 10 Pro**. Choose **How it works → Photo** and follow the light from the lens to a picture on the display.
+1. Open **iPhone 15 Pro**. Choose **How it works → Photo** and follow the light from the lens to a picture on the display.
 2. Select **Battery → Inspect part**. Drag to rotate, scroll or pinch to zoom, and use Space + drag or two fingers to pan. Press **0** to reset.
 3. Compare **Nothing Phone (3a)** with **Nothing Phone (3a) Pro**. How much does the AnTuTu score change? Check the version and sources before deciding what that difference means.
 
 ![Inside a phone](docs/lab.jpg)
+
+[View iPhone 15 Pro](https://janna62.github.io/TechnoScope/?phone=iPhone%2015%20Pro) to compare a real front and back photograph with the 3D reconstruction. Photo and texture attribution is in [Sources](THIRD_PARTY.md).
 
 Explore over 2,450 catalog entries. Cut through a 3D model, look at heat flow, compare up to four phones, design a concept and play six engineering games.
 

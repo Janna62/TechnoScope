@@ -271,7 +271,7 @@ function switchView(v) {
   $("show3").classList.toggle("active", v);
   $("show2").classList.toggle("active", !v);
   $("note").textContent = v
-    ? "Расположение деталей в 3D условное"
+    ? "Корпус и детали показаны условно"
     : index < 8
       ? "Руководство Apple"
       : "iFixit";
@@ -282,6 +282,7 @@ $("show2").onclick = () => switchView(false);
 function load(i) {
   cleanScene();
   reference(i);
+  configureExterior();
   $("show2").textContent = i < 8 ? "Руководство Apple" : "Разборка iFixit";
   photo = null;
   if (!renderer) {

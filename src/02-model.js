@@ -152,7 +152,7 @@ function build() {
   root.traverse((m) => {
     if (m.material) {
       m.geometry.dispose();
-      m.material.map?.dispose();
+      if(!m.userData.photo)m.material.map?.dispose();
       m.material.dispose();
     }
   });
@@ -400,6 +400,7 @@ function build() {
     1.1,
     p.b === "RedMagic" ? "white" : "#33383b",
   );
+  if(isPro())proExterior();
   for (let a of groups) {
     let center = new T.Box3().setFromObject(a).getCenter(new T.Vector3());
     a.userData.center = center;
@@ -521,7 +522,7 @@ function draw() {
     if (!solo) a.position.z = z[i] * t;
   });
   groups[11].children.forEach((m) => {
-    if (!m.material.map) {
+    if (!m.material.map && !isPro()) {
       m.material.transparent = true;
       m.material.opacity = !solo && t > 0.7 ? 0.44 : 1;
     }
