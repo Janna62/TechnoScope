@@ -50,9 +50,7 @@ function attach(el, is3) {
       let unit =
         (cam.top * 2) /
         (el.clientHeight *
-          zoom *
-          fit *
-          (solo ? 1 : 1 - 0.16 * Math.max(0, 2 * t - 1)));
+          cam.zoom);
       cam.position.x -= dx * unit;
       cam.position.y += dy * unit;
     } else {
@@ -311,11 +309,13 @@ function load(i) {
     "";
   solo = false;
   root.rotation.set(0, 0, 0);
+  root.position.set(0,0,0);
   build();
   finishModel();
+  makeHandset();
   reset();
-  mode(50);
-  t = 0.5;
+  mode(paired ? 100 : 50);
+  t = target;
   select(6);
   changeTool(false);
   switchView(true);

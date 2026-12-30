@@ -193,7 +193,7 @@ function build() {
       Infinix: 0x75b6a1,
       Tecno: 0xb9b4cd,
       ZTE: 0x618eaa,
-    }[p.b];
+    }[p.b] ?? body;
   g = groups[0];
   box(3.05, 6.45, 0.09, 0, 0, -0.19, black, R);
   box(2.91, 6.31, 0.015, 0, 0, -0.245, 0x254b66, R - 0.05);
@@ -423,7 +423,7 @@ function reset() {
   lab.smooth = null;
   cam.position.x = 0;
   cam.position.y = -0.48;
-  root.rotation.set(-0.18, solo ? -0.38 : -0.62, -0.1, "YXZ");
+  root.rotation.set(-0.18, solo ? -0.38 : paired ? -0.89 : -0.62, -0.1, "YXZ");
   zoom = 1;
   dirty = true;
 }
@@ -526,7 +526,8 @@ function draw() {
       m.material.opacity = !solo && t > 0.7 ? 0.44 : 1;
     }
   });
-  cam.zoom = zoom * fit * (solo ? 1 : 1 - 0.16 * Math.max(0, 2 * t - 1));
+  const pairScale = positionPair();
+  cam.zoom = zoom * fit * pairScale * (solo || handset.visible ? 1 : 1 - 0.16 * Math.max(0, 2 * t - 1));
   cam.updateProjectionMatrix();
   $("level").textContent = Math.round(zoom * 100) + "%";
   renderLab();

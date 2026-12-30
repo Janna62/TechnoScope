@@ -259,7 +259,7 @@ function demoTick() {
 function hitPart() {
   let hit = ray
     .intersectObjects(
-      groups.filter((a) => a.visible && !(lab.xray && a === groups[11])),
+      groups.filter((a) => a.visible && !(lab.xray && a === groups[11])).concat(handset.visible ? [handset] : []),
       true,
     )
     .find((h) => !lab.cut || clip.distanceToPoint(h.point) >= 0);
@@ -424,6 +424,7 @@ function renderLab() {
     a.traverse((m) => {
       let q = m.material;
       if (!q) return;
+      if(i===11 && q.map) m.visible=solo || t<.7;
       let translucent =
         !solo &&
         ((lab.xray && [0, 1, 11].includes(i)) || (i === 11 && t > 0.7));
@@ -439,6 +440,7 @@ function renderLab() {
         );
     });
   });
+  positionPair();
   renderer.render(scene, cam);
   overlay();
 }
@@ -481,7 +483,8 @@ function labInit() {
   });
   $("paint").oninput = (e) => {
     if (solo) $("solo").click();
-    mode(0);
+    if (!paired) mode(0);
+    finish.material.color.set(e.target.value);
     groups[11].children[0].material.color.set(e.target.value);
     reset();
   };
