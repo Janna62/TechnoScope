@@ -29,3 +29,27 @@ THE SOFTWARE.
 ## iPhone 15 Pro
 
 [Original photograph](https://commons.wikimedia.org/wiki/File:IPhone_15_Pro.JPG) by IPHONE 15, via Wikimedia Commons. The resized JPEG and derived front and rear texture projections are licensed under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). Device proportions and camera positions reference [Apple dimensional drawings](https://developer.apple.com/download/files/accessories/dimensional-drawings/iphone-15-pro.pdf) and [technical specifications](https://support.apple.com/en-us/111829). The 3D reconstruction is approximate.
+
+## Reviewed device photography
+
+Wikimedia Commons thumbnails, resized for display. The licenses below apply to the photographs separately from the MIT code.
+
+- iPhone 15 Pro (both) · [IPHONE 15](https://commons.wikimedia.org/wiki/File:IPhone_15_Pro.JPG) · [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)
+- iPhone 15 (rear) · [ThePhotoGraphIc](https://commons.wikimedia.org/wiki/File:Back_of_iPhone_15.jpg) · [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0)
+- iPhone 15 (front) · [Kyu3](https://commons.wikimedia.org/wiki/File:IPhone_15.jpg) · [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0)
+- iPhone 15 Plus (both) · [IPHONE 15](https://commons.wikimedia.org/wiki/File:IPhone_15_Plus.JPG) · [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0)
+- iPhone 15 Pro Max (front) · [Ayamano2021](https://commons.wikimedia.org/wiki/File:Front_of_iPhone_15_Pro_Max.jpg) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0)
+- iPhone 16 (rear) · [Kyu3a](https://commons.wikimedia.org/wiki/File:Back_of_iPhone_16_Blue_model.jpg) · [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0)
+- iPhone 16 Plus (rear) · [Kyu3a](https://commons.wikimedia.org/wiki/File:Back_of_iPhone_16_Plus.jpg) · [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0)
+- iPhone 16 Pro (rear) · [Kyu3a](https://commons.wikimedia.org/wiki/File:Back_of_iPhone_16_Pro_Silver_model.jpg) · [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0)
+- iPhone 16 Pro Max (rear) · [Kyu3a](https://commons.wikimedia.org/wiki/File:Back_of_iPhone_16_Pro_Max_Gold_model.jpg) · [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0)
+- Pixel 8 (rear) · [IXTA9839](https://commons.wikimedia.org/wiki/File:Google_Pixel_8_Rose_rear.jpg) · [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0)
+- Pixel 8 (front) · [IXTA9839](https://commons.wikimedia.org/wiki/File:Google_Pixel_8_Rose_front.jpg) · [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0)
+- Pixel 8 Pro (rear) · [SimonWaldherr](https://commons.wikimedia.org/wiki/File:Google_Pixel_8_Pro.jpg) · [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0)
+- Galaxy S23 (rear) · [Questions and](https://commons.wikimedia.org/wiki/File:Galaxy_s23.jpg) · [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0)
+- Galaxy S23 Ultra (rear) · [メイド理世](https://commons.wikimedia.org/wiki/File:Back_view_of_Samsung_Galaxy_S23_Ultra_Green.jpg) · [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0)
+- OnePlus 13 (rear) · [Maksdroider](https://commons.wikimedia.org/wiki/File:OnePlus_13_back.jpg) · [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0)
+- Xiaomi 14 (front) · [茅野ふたば](https://commons.wikimedia.org/wiki/File:Xiaomi_14_(July_10,_2026).jpg) · [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0)
+- Xiaomi 14 (rear) · [茅野ふたば](https://commons.wikimedia.org/wiki/File:Xiaomi_14_rear_(July_10,_2026).jpg) · [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0)
+- Huawei P30 Pro (rear) · [Designer2k2](https://commons.wikimedia.org/wiki/File:Huawei_P30_Pro_R%C3%BCckseite.jpg) · [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0)
+- OnePlus 6 (front) · [Pahkiqaz](https://commons.wikimedia.org/wiki/File:OnePlus_6_Front1.jpg) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0)

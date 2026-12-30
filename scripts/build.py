@@ -34,7 +34,9 @@ def build(lang):
     core = read('data/core.json')
     data = {'catalogRows':rows, 'weeklyData':updates, 'supplements':json.loads(hardware), 'corePhones':core}
     (folder/'catalog.js').write_text(''.join('const '+k+'='+json.dumps(v,ensure_ascii=False)+';\n' for k,v in data.items()))
-    files = ['vendor/three.min.js','catalog.js']
+    images=read('data/photos.json')
+    (folder/'photos.js').write_text('const verifiedPhotos = '+json.dumps(images,ensure_ascii=False)+';')
+    files = ['vendor/three.min.js','catalog.js','photos.js']
     for f in sorted(src.glob('*.js')):
         if f.name.startswith('05-') and f.stem != '05-'+lang:
             continue

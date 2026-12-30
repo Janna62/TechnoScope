@@ -1,7 +1,8 @@
 {
-  "Фото устройства":"Device photo",
-  "Вид сзади и спереди":"Rear and front views",
-  "Корпус и детали показаны условно":"Illustrative exterior and internals",
+  "Увеличить фото": "Enlarge photo",
+  "Фото устройства": "Device photo",
+  "Вид сзади и спереди": "Rear and front views",
+  "Корпус и детали показаны условно": "Illustrative exterior and internals",
   "Два вида": "Side by side",
   "Смартфоны": "Smartphones",
   "Энциклопедия": "Explore",
@@ -185,7 +186,7 @@
   "Значения могут зависеть от региона": "Values may vary by region",
   "баллов": "points",
   "Подтверждённого балла в каталоге нет": "No verified score in this catalog",
-  "Источник данных": "Source",
+  "Источник данных": "Data source",
   "С чем сравнить": "Similar phones",
   "Подбор по чипу, размеру экрана, платформе и году, если он известен": "Matched by chip, screen size, platform and year when available",
   "Заводской рисунок · Перетаскивай и увеличивай": "Apple repair manual",
@@ -534,5 +535,8 @@
   "Эта деталь выполняет другую работу. Попробуй ещё": "This part has another job. Try again",
   "Готово": "Done",
   "Все модули на месте": "All modules in place",
-  "Титан": "Titanium"
+  "Титан": "Titanium",
+  "С фото": "With photos",
+  "Вид спереди": "Front view",
+  "Вид сзади": "Rear view"
 }

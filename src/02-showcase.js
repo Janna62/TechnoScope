@@ -90,12 +90,48 @@ function positionPair(){
 }
 function configureExterior(){
   paired=isPro()&&preferPair;
-  $('pair').hidden=$('realPhoto').hidden=!isPro();
+  $('pair').hidden=!isPro();
+  const available=Boolean(verifiedPhotos[p.n]);
+  $('realPhoto').hidden=!available;
+  $('referenceSource').hidden=available;
+  $('referenceSource').href=p.url;
+  $('photoGallery').replaceChildren();
+  if ($('photoDialog').open) $('photoDialog').close();
   $('paintLabel').hidden=isPro();
   $('pair').setAttribute('aria-pressed',String(paired));
   $('pair').classList.toggle('active',paired);
 }
-$('realPhoto').onclick=()=>$('photoDialog').showModal();
+$('photoCount').textContent='('+Object.keys(verifiedPhotos).length+')';
+$('realPhoto').onclick=()=>{
+  const captions={front:'Вид спереди',rear:'Вид сзади',both:'Вид сзади и спереди'};
+  $('photoTitle').textContent=p.n;
+  const gallery=$('photoGallery');
+  gallery.replaceChildren();
+  function link(url,text){
+    const a=document.createElement('a');
+    a.href=url;
+    a.target='_blank';
+    a.rel='noopener';
+    a.textContent=text;
+    return a;
+  }
+  for(const entry of verifiedPhotos[p.n]){
+    const figure=document.createElement('figure');
+    const image=document.createElement('img');
+    const caption=document.createElement('figcaption');
+    const file='assets/'+entry.file;
+    image.alt=p.n+' · '+captions[entry.view];
+    image.src=file;
+    const full=link(file,'');
+    full.title='Увеличить фото';
+    full.append(image);
+    const license=entry.license.includes('/by-sa/')?'CC BY-SA 4.0':'CC BY 4.0';
+    caption.append(captions[entry.view]+' · ',link(entry.source,entry.artist),' · ',link(entry.license,license));
+    figure.append(full,caption);
+    gallery.append(figure);
+  }
+  $('photoDialog').showModal();
+};
 $('pair').onclick=()=>{
   preferPair=!paired;
   configureExterior();

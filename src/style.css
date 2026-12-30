@@ -1663,3 +1663,13 @@ aside {
 #photoDialog img{width:100%;max-height:68dvh;object-fit:contain}
 #realPhoto{color:var(--ink);border:1px solid #fa591d}
 #labbar [hidden],#controls [hidden]{display:none!important}
+#referenceSource{color:inherit;font-size:14px;padding:10px;text-underline-offset:3px}
+#photoGallery{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(285px,100%),1fr));gap:18px}
+#photoGallery figure{margin:0}
+#photoGallery figcaption{font-size:14px;line-height:1.6;padding-top:8px}
+#photoGallery a{color:inherit;text-underline-offset:3px}
+#photoGallery img{display:block;border-radius:10px;max-height:62dvh}
+#books .catalogPhoto{display:block;width:100%;height:108px;object-fit:contain;margin-bottom:8px}
+#photoGallery img{cursor:zoom-in}
+#photoDialog form{position:sticky;top:0;background:var(--paper);padding:6px 0}
+#photoGallery a:focus-visible{outline:3px solid #2672c4;outline-offset:2px}

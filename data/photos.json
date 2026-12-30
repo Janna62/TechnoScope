@@ -1,0 +1,167 @@
+{
+  "iPhone 15 Pro": [
+    {
+      "file": "iphone15pro.jpg",
+      "view": "both",
+      "artist": "IPHONE 15",
+      "source": "https://commons.wikimedia.org/wiki/File:IPhone_15_Pro.JPG",
+      "license": "https://creativecommons.org/licenses/by-sa/4.0/"
+    }
+  ],
+  "iPhone 15": [
+    {
+      "file": "iphone-15-rear.jpg",
+      "view": "rear",
+      "artist": "ThePhotoGraphIc",
+      "source": "https://commons.wikimedia.org/wiki/File:Back_of_iPhone_15.jpg",
+      "license": "https://creativecommons.org/licenses/by-sa/4.0"
+    },
+    {
+      "file": "iphone-15-front.jpg",
+      "view": "front",
+      "artist": "Kyu3",
+      "source": "https://commons.wikimedia.org/wiki/File:IPhone_15.jpg",
+      "license": "https://creativecommons.org/licenses/by-sa/4.0"
+    }
+  ],
+  "iPhone 15 Plus": [
+    {
+      "file": "iphone-15-plus-both.jpg",
+      "view": "both",
+      "artist": "IPHONE 15",
+      "source": "https://commons.wikimedia.org/wiki/File:IPhone_15_Plus.JPG",
+      "license": "https://creativecommons.org/licenses/by-sa/4.0"
+    }
+  ],
+  "iPhone 15 Pro Max": [
+    {
+      "file": "iphone-15-pro-max-front.jpg",
+      "view": "front",
+      "artist": "Ayamano2021",
+      "source": "https://commons.wikimedia.org/wiki/File:Front_of_iPhone_15_Pro_Max.jpg",
+      "license": "https://creativecommons.org/licenses/by/4.0"
+    }
+  ],
+  "iPhone 16": [
+    {
+      "file": "iphone-16-rear.jpg",
+      "view": "rear",
+      "artist": "Kyu3a",
+      "source": "https://commons.wikimedia.org/wiki/File:Back_of_iPhone_16_Blue_model.jpg",
+      "license": "https://creativecommons.org/licenses/by-sa/4.0"
+    }
+  ],
+  "iPhone 16 Plus": [
+    {
+      "file": "iphone-16-plus-rear.jpg",
+      "view": "rear",
+      "artist": "Kyu3a",
+      "source": "https://commons.wikimedia.org/wiki/File:Back_of_iPhone_16_Plus.jpg",
+      "license": "https://creativecommons.org/licenses/by-sa/4.0"
+    }
+  ],
+  "iPhone 16 Pro": [
+    {
+      "file": "iphone-16-pro-rear.jpg",
+      "view": "rear",
+      "artist": "Kyu3a",
+      "source": "https://commons.wikimedia.org/wiki/File:Back_of_iPhone_16_Pro_Silver_model.jpg",
+      "license": "https://creativecommons.org/licenses/by-sa/4.0"
+    }
+  ],
+  "iPhone 16 Pro Max": [
+    {
+      "file": "iphone-16-pro-max-rear.jpg",
+      "view": "rear",
+      "artist": "Kyu3a",
+      "source": "https://commons.wikimedia.org/wiki/File:Back_of_iPhone_16_Pro_Max_Gold_model.jpg",
+      "license": "https://creativecommons.org/licenses/by-sa/4.0"
+    }
+  ],
+  "Pixel 8": [
+    {
+      "file": "pixel-8-rear.jpg",
+      "view": "rear",
+      "artist": "IXTA9839",
+      "source": "https://commons.wikimedia.org/wiki/File:Google_Pixel_8_Rose_rear.jpg",
+      "license": "https://creativecommons.org/licenses/by-sa/4.0"
+    },
+    {
+      "file": "pixel-8-front.jpg",
+      "view": "front",
+      "artist": "IXTA9839",
+      "source": "https://commons.wikimedia.org/wiki/File:Google_Pixel_8_Rose_front.jpg",
+      "license": "https://creativecommons.org/licenses/by-sa/4.0"
+    }
+  ],
+  "Pixel 8 Pro": [
+    {
+      "file": "pixel-8-pro-rear.jpg",
+      "view": "rear",
+      "artist": "SimonWaldherr",
+      "source": "https://commons.wikimedia.org/wiki/File:Google_Pixel_8_Pro.jpg",
+      "license": "https://creativecommons.org/licenses/by-sa/4.0"
+    }
+  ],
+  "Galaxy S23": [
+    {
+      "file": "galaxy-s23-rear.jpg",
+      "view": "rear",
+      "artist": "Questions and",
+      "source": "https://commons.wikimedia.org/wiki/File:Galaxy_s23.jpg",
+      "license": "https://creativecommons.org/licenses/by-sa/4.0"
+    }
+  ],
+  "Galaxy S23 Ultra": [
+    {
+      "file": "galaxy-s23-ultra-rear.jpg",
+      "view": "rear",
+      "artist": "メイド理世",
+      "source": "https://commons.wikimedia.org/wiki/File:Back_view_of_Samsung_Galaxy_S23_Ultra_Green.jpg",
+      "license": "https://creativecommons.org/licenses/by-sa/4.0"
+    }
+  ],
+  "OnePlus 13": [
+    {
+      "file": "oneplus-13-rear.jpg",
+      "view": "rear",
+      "artist": "Maksdroider",
+      "source": "https://commons.wikimedia.org/wiki/File:OnePlus_13_back.jpg",
+      "license": "https://creativecommons.org/licenses/by-sa/4.0"
+    }
+  ],
+  "Xiaomi 14": [
+    {
+      "file": "xiaomi-14-front.jpg",
+      "view": "front",
+      "artist": "茅野ふたば",
+      "source": "https://commons.wikimedia.org/wiki/File:Xiaomi_14_(July_10,_2026).jpg",
+      "license": "https://creativecommons.org/licenses/by-sa/4.0"
+    },
+    {
+      "file": "xiaomi-14-rear.jpg",
+      "view": "rear",
+      "artist": "茅野ふたば",
+      "source": "https://commons.wikimedia.org/wiki/File:Xiaomi_14_rear_(July_10,_2026).jpg",
+      "license": "https://creativecommons.org/licenses/by-sa/4.0"
+    }
+  ],
+  "Huawei P30 Pro": [
+    {
+      "file": "huawei-p30-pro-rear.jpg",
+      "view": "rear",
+      "artist": "Designer2k2",
+      "source": "https://commons.wikimedia.org/wiki/File:Huawei_P30_Pro_R%C3%BCckseite.jpg",
+      "license": "https://creativecommons.org/licenses/by-sa/4.0"
+    }
+  ],
+  "OnePlus 6": [
+    {
+      "file": "oneplus-6-front.jpg",
+      "view": "front",
+      "artist": "Pahkiqaz",
+      "source": "https://commons.wikimedia.org/wiki/File:OnePlus_6_Front1.jpg",
+      "license": "https://creativecommons.org/licenses/by/4.0"
+    }
+  ]
+}

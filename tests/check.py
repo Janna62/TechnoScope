@@ -38,3 +38,17 @@ assert len(set(urls)) == len(urls) == (len(records)+len(core)+7)*2
 for url in urls:
     target = Path('dist') / url.split('/TechnoScope/')[1]
     assert target.is_file() or (target/'index.html').is_file()
+
+images = json.loads(Path('data/photos.json').read_text())
+all_names = names | {row['n'] for row in core}
+assert set(images) <= all_names
+for model, photos in images.items():
+    assert photos and len({p['view'] for p in photos}) == len(photos)
+    for p in photos:
+        assert p['view'] in ('front','rear','both')
+        assert p['artist'] and p['source'].startswith('https://commons.wikimedia.org/wiki/File:')
+        assert p['license'].rstrip('/') in ('https://creativecommons.org/licenses/by/4.0','https://creativecommons.org/licenses/by-sa/4.0')
+        assert re.fullmatch('[a-z0-9-]+[.]jpg',p['file'])
+        for root in [Path('dist'),Path('dist/ru')]:
+            assert (root/'assets'/p['file']).read_bytes().startswith(b'\xff\xd8')
+print(len(images),'models with photographs')

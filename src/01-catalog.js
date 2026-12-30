@@ -331,6 +331,14 @@ function renderPage() {
         ? "<strong>AnTuTu " + a.group + " · " + fmt(a.score) + "</strong>"
         : "");
     btn.onclick = () => openPhone(a.id);
+    if (verifiedPhotos[a.n]) {
+      const thumbnail=document.createElement("img");
+      thumbnail.src="assets/"+verifiedPhotos[a.n][0].file;
+      thumbnail.loading="lazy";
+      thumbnail.alt="";
+      thumbnail.className="catalogPhoto";
+      btn.prepend(thumbnail);
+    }
     $("books").append(btn);
   }
   if (!matches.length)
@@ -345,6 +353,7 @@ function filter() {
       (!$("maker").value || a.b === $("maker").value) &&
       (!$("yr").value || a.year == +$("yr").value) &&
       (!$("cpu").value || a.c === $("cpu").value) &&
+      (!$("withPhoto").checked || verifiedPhotos[a.n]) &&
       (!$("scored").checked || a.score) &&
       (!$("testVer").value || a.group === $("testVer").value) &&
       (!$("favs").checked || saved.has(a.n)),
@@ -367,7 +376,7 @@ function filter() {
 function library(v = "") {
   for (let id of ["maker", "yr", "cpu", "testVer"]) $(id).value = "";
   $("order").value = "year";
-  $("favs").checked = $("scored").checked = false;
+  $("withPhoto").checked = $("favs").checked = $("scored").checked = false;
   $("query").value = v;
   $("list").replaceChildren();
   filter();
@@ -378,6 +387,7 @@ for (let id of [
   "maker",
   "yr",
   "cpu",
+  "withPhoto",
   "scored",
   "testVer",
   "favs",
